@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-26T10:28:26Z",
-  "generated_at_ist": "2026-12-26T15:58:26+05:30",
+  "generated_at_utc": "2026-12-27T10:37:35Z",
+  "generated_at_ist": "2026-12-27T16:07:35+05:30",
   "watchlist": [
     "HDFCBANK.NS",
     "ICICIBANK.NS",
@@ -28,7 +28,7 @@
   "ticker_count": 21,
   "tickers": {
     "HDFCBANK.NS": {
-      "data_as_of": "2026-12-26T10:26:38Z",
+      "data_as_of": "2026-12-27T10:35:58Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -47,7 +47,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:38Z"
+          "sourced_at": "2026-12-27T10:35:58Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -62,15 +62,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 571.2142811487549,
-        "upside_pct": -0.335642845837689,
-        "bear_value": 485.5321389764417,
-        "bull_value": 656.8964233210681,
+        "target_price": 571.2152198936906,
+        "upside_pct": -0.33564175401989926,
+        "bear_value": 485.532936909637,
+        "bull_value": 656.8975028777442,
         "primary_model": "financial",
-        "primary_value": 586.4601893130007,
+        "primary_value": 586.4643273490026,
         "secondary_model": "Peer-multiple median",
-        "secondary_value": 548.3454189023862,
-        "blended_value": 571.2142811487549,
+        "secondary_value": 548.3415587107226,
+        "blended_value": 571.2152198936906,
         "confidence_score": 80,
         "confidence_components": [
           {
@@ -111,7 +111,7 @@
           }
         ],
         "models_agree": true,
-        "beta": 1.0482642736576195,
+        "beta": 1.0482644544278525,
         "beta_source": "regression",
         "beta_months": 60
       },
@@ -119,7 +119,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.335642845837689,
+        "upside_pct": -0.33564175401989926,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -34% downside, beyond the \u221220% margin required at Amber quality.",
@@ -454,36 +454,36 @@
         "value_driver": null
       },
       "cost_of_capital": {
-        "wacc": 0.14368742960694184,
+        "wacc": 0.14368718033728994,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
-        "equity_value": 13272041390080.0,
+        "equity_value": 13272250056704.0,
         "debt_value": 7354432866666.667,
         "debt_value_is_book": true,
-        "equity_weight": 0.6434469228660772,
-        "debt_weight": 0.35655307713392276,
+        "equity_weight": 0.6434505298797283,
+        "debt_weight": 0.3565494701202716,
         "beta": {
-          "raw_regression_beta": 0.9311883999446862,
+          "raw_regression_beta": 0.931188693066195,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 500 (^CRSLDX)",
-          "blume_beta": 0.9538962279629397,
+          "blume_beta": 0.9538964243543506,
           "bottom_up_beta": null,
           "avg_unlevered_beta": null,
           "unlevered_peer_betas": [],
-          "target_debt_to_equity": 0.5541297416510195,
+          "target_debt_to_equity": 0.5541210296103365,
           "peer_count": 4,
-          "beta_used": 0.9538962279629397,
+          "beta_used": 0.9538964243543506,
           "beta_used_source": "blume_regression_financial"
         },
         "cost_of_equity": {
-          "capm_ke": 0.1181727359574058,
+          "capm_ke": 0.11817274970480457,
           "capm_ke_bottom_up": null,
-          "beta_used": 0.9538962279629397,
+          "beta_used": 0.9538964243543506,
           "size_premium": 0.005,
           "implied_ke": 0.07757627376897998,
           "implied_method": "residual_income",
-          "implied_gap": -0.040596462188425816,
+          "implied_gap": -0.04059647593582459,
           "gordon_implied_ke": 0.06578034605000001,
           "rim_implied_ke": 0.07757627376897998
         },
@@ -510,36 +510,36 @@
         },
         "bridge": {
           "model": "financial",
-          "wacc": 0.14368742960694184,
-          "shares": 15436197164.0,
-          "value_per_share": 586.4601893130007,
-          "reported_value_per_share": 586.4601893130007,
+          "wacc": 0.14368718033728994,
+          "shares": 15436439406.0,
+          "value_per_share": 586.4643273490026,
+          "reported_value_per_share": 586.4643273490026,
           "reconciles": true,
           "reconciliation_error": 0.0,
           "steps": [
             {
               "label": "Book value / share",
-              "value": 336.072858158266,
+              "value": 336.06758421139494,
               "kind": "component"
             },
             {
               "label": "Justified P/B multiple",
-              "value": 1.7654031660026133,
+              "value": 1.7654400945372133,
               "kind": "component"
             },
             {
               "label": "Equity value",
-              "value": 9052715111072.244,
+              "value": 9052921052903.428,
               "kind": "subtotal"
             },
             {
               "label": "Shares outstanding",
-              "value": 15436197164.0,
+              "value": 15436439406.0,
               "kind": "divisor"
             },
             {
               "label": "Intrinsic value / share",
-              "value": 586.4601893130007,
+              "value": 586.4643273490026,
               "kind": "result"
             }
           ]
@@ -555,11 +555,11 @@
           "row_driver": "Ke",
           "col_driver": "Terminal growth",
           "row_values": [
-            0.09817273595740579,
-            0.10567273595740578,
-            0.11317273595740579,
-            0.1206727359574058,
-            0.1281727359574058
+            0.09817274970480457,
+            0.10567274970480456,
+            0.11317274970480456,
+            0.12067274970480457,
+            0.12817274970480458
           ],
           "col_values": [
             0.04,
@@ -570,89 +570,89 @@
           ],
           "values": [
             [
-              693.9721130965819,
-              727.9910445833294,
-              769.0718401744591,
-              819.6680845042696,
-              883.518878989004
+              693.9757898214618,
+              727.9954912496999,
+              769.077214596285,
+              819.6745985453297,
+              883.5268264184621
             ],
             [
-              614.7186638174153,
-              638.0011545904335,
-              665.4656727728524,
-              698.3501702919906,
-              738.4346957555478
+              614.7219372409572,
+              638.0050719768384,
+              665.470348758754,
+              698.3557531125726,
+              738.4413817941067
             ],
             [
-              551.7117266254761,
-              567.8116779290021,
-              586.4601893130007,
-              608.3144140053181,
-              634.278681993099
+              551.7146763698455,
+              567.8151784996642,
+              586.4643273490026,
+              608.31929833052,
+              634.2844518966976
             ],
             [
-              500.42007399235104,
-              511.53529872071556,
-              524.2232975291812,
-              538.843300330399,
-              555.872952634069
+              500.4227582448903,
+              511.53846257008445,
+              524.227008531075,
+              538.847641395389,
+              555.8780270623123
             ],
             [
-              457.85418881038623,
-              465.4082271960982,
-              473.92859205013644,
-              483.61337487250063,
-              494.7187817443993
+              457.8566513762489,
+              465.41111337347587,
+              473.9319558582453,
+              483.61728136697457,
+              494.72331024334954
             ]
           ],
-          "base_row": 0.11317273595740579,
+          "base_row": 0.11317274970480456,
           "base_col": 0.05
         },
         "tornado": [
           {
             "driver": "Ke",
-            "low_input": 0.09817273595740579,
-            "high_input": 0.1281727359574058,
-            "low_value": 769.0718401744591,
-            "high_value": 473.92859205013644,
-            "base_value": 586.4601893130007,
-            "swing": 295.14324812432267
+            "low_input": 0.09817274970480457,
+            "high_input": 0.12817274970480458,
+            "low_value": 769.077214596285,
+            "high_value": 473.9319558582453,
+            "base_value": 586.4643273490026,
+            "swing": 295.1452587380397
           },
           {
             "driver": "ROE",
-            "low_input": 0.14152534806425132,
-            "high_input": 0.1815253480642513,
-            "low_value": 481.28944571215897,
-            "high_value": 691.6309329138426,
-            "base_value": 586.4601893130007,
-            "swing": 210.3414872016836
+            "low_input": 0.1415277052110259,
+            "high_input": 0.18152770521102587,
+            "low_value": 481.2950644758303,
+            "high_value": 691.6335902221747,
+            "base_value": 586.4643273490026,
+            "swing": 210.33852574634437
           },
           {
             "driver": "Terminal g",
             "low_input": 0.04,
             "high_input": 0.060000000000000005,
-            "low_value": 551.7117266254761,
-            "high_value": 634.278681993099,
-            "base_value": 586.4601893130007,
-            "swing": 82.56695536762288
+            "low_value": 551.7146763698455,
+            "high_value": 634.2844518966976,
+            "base_value": 586.4643273490026,
+            "swing": 82.56977552685214
           }
         ],
         "scenarios": [
           {
             "name": "base",
             "assumptions": {
-              "ke": 0.11317273595740579,
-              "roe": 0.1615253480642513,
+              "ke": 0.11317274970480456,
+              "roe": 0.16152770521102588,
               "g": 0.05
             },
-            "intrinsic_value": 586.4601893130007,
-            "target_12m": 615.7831987786508,
-            "target_y_year": 678.9009766534625,
+            "intrinsic_value": 586.4643273490026,
+            "target_12m": 615.7875437164528,
+            "target_y_year": 678.9057669473892,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 586.4601893130007,
+                "value": 586.4643273490026,
                 "kind": "subtotal"
               },
               {
@@ -662,7 +662,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 678.9009766534625,
+                "value": 678.9057669473892,
                 "kind": "result"
               }
             ],
@@ -671,18 +671,18 @@
           {
             "name": "bull",
             "assumptions": {
-              "ke": 0.1031727359574058,
-              "roe": 0.1815253480642513,
+              "ke": 0.10317274970480457,
+              "roe": 0.18152770521102587,
               "g": 0.055
             },
-            "intrinsic_value": 872.5109040540964,
-            "target_12m": 920.4990037770716,
-            "target_y_year": 1024.538403678975,
+            "intrinsic_value": 872.5148151199958,
+            "target_12m": 920.5031299515955,
+            "target_y_year": 1024.5429962143744,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 872.5109040540964,
+                "value": 872.5148151199958,
                 "kind": "subtotal"
               },
               {
@@ -692,7 +692,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 1024.538403678975,
+                "value": 1024.5429962143744,
                 "kind": "result"
               }
             ],
@@ -701,18 +701,18 @@
           {
             "name": "bear",
             "assumptions": {
-              "ke": 0.12317273595740579,
-              "roe": 0.14152534806425132,
+              "ke": 0.12317274970480456,
+              "roe": 0.1415277052110259,
               "g": 0.045000000000000005
             },
-            "intrinsic_value": 410.18587342928544,
-            "target_12m": 428.64423773360323,
-            "target_y_year": 468.09022371103805,
+            "intrinsic_value": 410.19013202691576,
+            "target_12m": 428.6486879681269,
+            "target_y_year": 468.0950834783938,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 410.18587342928544,
+                "value": 410.19013202691576,
                 "kind": "subtotal"
               },
               {
@@ -722,7 +722,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 468.09022371103805,
+                "value": 468.0950834783938,
                 "kind": "result"
               }
             ],
@@ -744,8 +744,8 @@
         "change_pct": -0.006011574805816474,
         "week_52_low": 669.2,
         "week_52_high": 1006.4,
-        "market_cap": 13272041390080.0,
-        "market_cap_usd": 142817619607.01602
+        "market_cap": 13272250056704.0,
+        "market_cap_usd": 142819865024.2548
       },
       "financials": {
         "income_statement": [
@@ -857,38 +857,38 @@
         "model_used": "financial",
         "route_reason": "Financial sector detected (Banks - Regional). Using Justified P/B via ROE spread model.",
         "confidence": "high",
-        "intrinsic_value": 586.4601893130007,
-        "market_divergence_pct": -0.3179109219434744,
+        "intrinsic_value": 586.4643273490026,
+        "market_divergence_pct": -0.3179061091544515,
         "diverges_materially": false,
         "dcf": null,
         "residual_income": null,
         "excess_return": null,
         "financial": {
-          "justified_pb": 1.7654031660026133,
-          "intrinsic_value": 586.4601893130007,
-          "pb_model_value": 593.30408780015,
-          "book_value_per_share": 336.072858158266,
-          "total_book_value_per_share": 529.1067167143888,
+          "justified_pb": 1.7654400945372133,
+          "intrinsic_value": 586.4643273490026,
+          "pb_model_value": 593.307187641058,
+          "book_value_per_share": 336.06758421139494,
+          "total_book_value_per_share": 529.0984135127308,
           "book_basis": "tangible_reported",
-          "cost_of_equity": 0.11317273595740579,
-          "roe": 0.1615253480642513,
+          "cost_of_equity": 0.11317274970480456,
+          "roe": 0.16152770521102588,
           "roe_basis": "forward_normalized",
           "trailing_roe": 0.15331803720645432,
-          "forward_roe": 0.1615253480642513,
+          "forward_roe": 0.16152770521102588,
           "forward_eps": 61.3945,
-          "projected_tangible_book_per_share": 380.0920458352988,
+          "projected_tangible_book_per_share": 380.0864992156727,
           "valuation_method": "two_stage_ri",
-          "single_stage_value": 593.30408780015,
+          "single_stage_value": 593.307187641058,
           "explicit_years": 5,
           "fade_years": 5,
-          "terminal_rote": 0.13734904201082854,
-          "terminal_value_share": 0.21428062930183006,
-          "implied_exit_ptbv": 1.3827015830013065,
-          "implied_ptbv": 1.7450388363014437,
+          "terminal_rote": 0.13735022745791522,
+          "terminal_value_share": 0.21428751616396127,
+          "implied_exit_ptbv": 1.3827200472686065,
+          "implied_ptbv": 1.745078534501268,
           "growth_rate": 0.05,
-          "retention_ratio": 0.7169891061419633,
-          "roe_ke_spread": 0.04835261210684552,
-          "shares_outstanding": 15436197164.0,
+          "retention_ratio": 0.7169846648197762,
+          "roe_ke_spread": 0.04835495550622132,
+          "shares_outstanding": 15436439406.0,
           "sensitivity_roe_labels": [
             0.1215,
             0.1415,
@@ -953,12 +953,12 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 491.96765805477236,
+          "low": 491.9599376714451,
           "high": 604.72317975,
-          "median": 548.3454189023862,
+          "median": 548.3415587107226,
           "implied_pe": 604.72317975,
           "implied_ev_ebitda": null,
-          "implied_pb": 491.96765805477236,
+          "implied_pb": 491.9599376714451,
           "implied_ev_sales": null
         },
         "comps": [
@@ -973,7 +973,7 @@
           {
             "ticker": "AXISBANK.NS",
             "name": "Axis Bank Ltd.",
-            "pe": 14.790872,
+            "pe": 14.5392885,
             "ev_ebitda": null,
             "pb": 1.8754678,
             "ev_sales": 7.732
@@ -1018,11 +1018,11 @@
           "accruals_ratio": -0.008208930888630197,
           "cfo_ebitda_ratio": 0.0,
           "earnings_quality_flags": [],
-          "implied_revenue_cagr": 0.08825950166817005,
-          "dcf_vs_price_gap_pct": -0.3179109219434744,
-          "adjusted_dcf_value": 586.4601893130007,
-          "blended_value": 586.4601893130007,
-          "blended_upside_pct": -0.3179109219434744,
+          "implied_revenue_cagr": 0.08825879607527926,
+          "dcf_vs_price_gap_pct": -0.3179061091544515,
+          "adjusted_dcf_value": 586.4643273490026,
+          "blended_value": 586.4643273490026,
+          "blended_upside_pct": -0.3179061091544515,
           "narrative_bullets": [],
           "diverges_materially": false
         },
@@ -1033,11 +1033,11 @@
         "broker_recommendation": "strong_buy",
         "broker_analyst_count": 40,
         "broker_upside_pct": 0.13160037217957676,
-        "model_vs_broker_pct": -0.3972350179217836
+        "model_vs_broker_pct": -0.3972307648399172
       }
     },
     "ICICIBANK.NS": {
-      "data_as_of": "2026-12-26T10:26:40Z",
+      "data_as_of": "2026-12-27T10:36:00Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -1056,7 +1056,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:40Z"
+          "sourced_at": "2026-12-27T10:36:00Z"
         },
         "disclosures": []
       },
@@ -1069,15 +1069,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 826.3272175904526,
-        "upside_pct": -0.49305078675432357,
-        "bear_value": 702.3781349518847,
-        "bull_value": 950.2763002290204,
+        "target_price": 826.3329020663574,
+        "upside_pct": -0.49304729934579306,
+        "bear_value": 702.3829667564038,
+        "bull_value": 950.2828373763109,
         "primary_model": "financial",
-        "primary_value": 861.8687999801721,
+        "primary_value": 861.8824905699339,
         "secondary_model": "Peer-multiple median",
-        "secondary_value": 773.0148440058734,
-        "blended_value": 826.3272175904526,
+        "secondary_value": 773.0085193109926,
+        "blended_value": 826.3329020663574,
         "confidence_score": 65,
         "confidence_components": [
           {
@@ -1126,7 +1126,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.49305078675432357,
+        "upside_pct": -0.49304729934579306,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -49% downside, beyond the \u221220% margin required at Amber quality.",
@@ -1476,15 +1476,15 @@
         "value_driver": null
       },
       "cost_of_capital": {
-        "wacc": 0.14287675325431998,
+        "wacc": 0.1428764250105846,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
-        "equity_value": 11715203825664.0,
+        "equity_value": 11715519447040.0,
         "debt_value": 2040885980000.0,
         "debt_value_is_book": true,
-        "equity_weight": 0.8516376376694142,
-        "debt_weight": 0.1483623623305858,
+        "equity_weight": 0.8516410416351663,
+        "debt_weight": 0.14835895836483373,
         "beta": {
           "raw_regression_beta": 1.1528827374043582,
           "raw_beta_obs": 104,
@@ -1493,7 +1493,7 @@
           "bottom_up_beta": null,
           "avg_unlevered_beta": null,
           "unlevered_peer_betas": [],
-          "target_debt_to_equity": 0.17420832026235153,
+          "target_debt_to_equity": 0.17420362701165953,
           "peer_count": 5,
           "beta_used": 1.10243143406092,
           "beta_used_source": "blume_regression_financial"
@@ -1532,36 +1532,36 @@
         },
         "bridge": {
           "model": "financial",
-          "wacc": 0.14287675325431998,
-          "shares": 7187241460.0,
-          "value_per_share": 861.868799980172,
-          "reported_value_per_share": 861.8687999801721,
+          "wacc": 0.1428764250105846,
+          "shares": 7187435028.0,
+          "value_per_share": 861.8824905699339,
+          "reported_value_per_share": 861.8824905699339,
           "reconciles": true,
-          "reconciliation_error": 1.1368683772161603e-13,
+          "reconciliation_error": 0.0,
           "steps": [
             {
               "label": "Book value / share",
-              "value": 490.466841363084,
+              "value": 490.4536323830822,
               "kind": "component"
             },
             {
               "label": "Justified P/B multiple",
-              "value": 1.6504078266243076,
+              "value": 1.6504632407576212,
               "kind": "component"
             },
             {
               "label": "Equity value",
-              "value": 6194459172297.939,
+              "value": 6194724402742.223,
               "kind": "subtotal"
             },
             {
               "label": "Shares outstanding",
-              "value": 7187241460.0,
+              "value": 7187435028.0,
               "kind": "divisor"
             },
             {
               "label": "Intrinsic value / share",
-              "value": 861.8687999801721,
+              "value": 861.8824905699339,
               "kind": "result"
             }
           ]
@@ -1592,39 +1592,39 @@
           ],
           "values": [
             [
-              1000.8723389946716,
-              1038.5202214660806,
-              1082.5959259740223,
-              1134.8992839519492,
-              1197.9712526344083
+              1000.8856805926621,
+              1038.53533904844,
+              1082.613122763952,
+              1134.918948077095,
+              1197.9938920883944
             ],
             [
-              902.1931912529654,
-              928.9257413762211,
-              959.7043742974371,
-              995.5228847247938,
-              1037.7295496766362
+              902.2052174609026,
+              928.9392636082497,
+              959.7196189830338,
+              995.5401339088115,
+              1037.74916085707
             ],
             [
-              821.2259457122773,
-              840.2541709048677,
-              861.8687999801721,
-              886.6356189213623,
-              915.2984172351959
+              821.2368926292818,
+              840.2664023582076,
+              861.882490569934,
+              886.6509814420858,
+              915.3157146923384
             ],
             [
-              753.5946616385212,
-              767.0359577062071,
-              782.1352361156137,
-              799.2194282406582,
-              818.7074678337941
+              753.6047070325556,
+              767.0471233330514,
+              782.1476601558576,
+              799.2332761222085,
+              818.7229398995929
             ],
             [
-              696.2552229414767,
-              705.5551693871518,
-              715.9051243464494,
-              727.4935536556598,
-              740.5568970229398
+              696.2645040025284,
+              705.5654400474256,
+              715.9164963364392,
+              727.5061587603452,
+              740.5708921866445
             ]
           ],
           "base_row": 0.12357020038426442,
@@ -1635,28 +1635,28 @@
             "driver": "Ke",
             "low_input": 0.10857020038426442,
             "high_input": 0.13857020038426443,
-            "low_value": 1082.5959259740223,
-            "high_value": 715.9051243464494,
-            "base_value": 861.8687999801721,
-            "swing": 366.6908016275729
+            "low_value": 1082.613122763952,
+            "high_value": 715.9164963364392,
+            "base_value": 861.882490569934,
+            "swing": 366.6966264275129
           },
           {
             "driver": "ROE",
-            "low_input": 0.15142083452050864,
-            "high_input": 0.19142083452050862,
-            "low_value": 719.9048934753791,
-            "high_value": 1003.8327064849652,
-            "base_value": 861.8687999801721,
-            "swing": 283.9278130095861
+            "low_input": 0.15142491134940064,
+            "high_input": 0.19142491134940062,
+            "low_value": 719.9210955000437,
+            "high_value": 1003.8438856398242,
+            "base_value": 861.882490569934,
+            "swing": 283.92279013978043
           },
           {
             "driver": "Terminal g",
             "low_input": 0.04,
             "high_input": 0.060000000000000005,
-            "low_value": 821.2259457122773,
-            "high_value": 915.2984172351959,
-            "base_value": 861.8687999801721,
-            "swing": 94.07247152291859
+            "low_value": 821.2368926292818,
+            "high_value": 915.3157146923384,
+            "base_value": 861.882490569934,
+            "swing": 94.07882206305658
           }
         ],
         "scenarios": [
@@ -1664,17 +1664,17 @@
             "name": "base",
             "assumptions": {
               "ke": 0.12357020038426442,
-              "roe": 0.17142083452050863,
+              "roe": 0.17142491134940063,
               "g": 0.05
             },
-            "intrinsic_value": 861.8687999801721,
-            "target_12m": 904.9622399791807,
-            "target_y_year": 997.7208695770468,
+            "intrinsic_value": 861.882490569934,
+            "target_12m": 904.9766150984308,
+            "target_y_year": 997.7367181460199,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 861.8687999801721,
+                "value": 861.882490569934,
                 "kind": "subtotal"
               },
               {
@@ -1684,7 +1684,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 997.7208695770468,
+                "value": 997.7367181460199,
                 "kind": "result"
               }
             ],
@@ -1694,17 +1694,17 @@
             "name": "bull",
             "assumptions": {
               "ke": 0.11357020038426442,
-              "roe": 0.19142083452050862,
+              "roe": 0.19142491134940062,
               "g": 0.055
             },
-            "intrinsic_value": 1216.3368852891012,
-            "target_12m": 1283.2354139800018,
-            "target_y_year": 1428.2730966450913,
+            "intrinsic_value": 1216.3517161134741,
+            "target_12m": 1283.251060499715,
+            "target_y_year": 1428.2905116126954,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 1216.3368852891012,
+                "value": 1216.3517161134741,
                 "kind": "subtotal"
               },
               {
@@ -1714,7 +1714,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 1428.2730966450913,
+                "value": 1428.2905116126954,
                 "kind": "result"
               }
             ],
@@ -1724,17 +1724,17 @@
             "name": "bear",
             "assumptions": {
               "ke": 0.13357020038426443,
-              "roe": 0.15142083452050864,
+              "roe": 0.15142491134940064,
               "g": 0.045000000000000005
             },
-            "intrinsic_value": 627.4641503768385,
-            "target_12m": 655.7000371437962,
-            "target_y_year": 716.0408330619539,
+            "intrinsic_value": 627.4770869458423,
+            "target_12m": 655.7135558584051,
+            "target_y_year": 716.0555958362748,
             "horizon_years": 3,
             "bridge_to_target": [
               {
                 "label": "Intrinsic value / share (today)",
-                "value": 627.4641503768385,
+                "value": 627.4770869458423,
                 "kind": "subtotal"
               },
               {
@@ -1744,7 +1744,7 @@
               },
               {
                 "label": "3-year target / share",
-                "value": 716.0408330619539,
+                "value": 716.0555958362748,
                 "kind": "result"
               }
             ],
@@ -1766,8 +1766,8 @@
         "change_pct": -0.0012866709254030786,
         "week_52_low": 1187.6,
         "week_52_high": 1685.1,
-        "market_cap": 11715203825664.0,
-        "market_cap_usd": 126064821109.04982
+        "market_cap": 11715519447040.0,
+        "market_cap_usd": 126068217443.66727
       },
       "financials": {
         "income_statement": [
@@ -1900,38 +1900,38 @@
         "model_used": "financial",
         "route_reason": "Financial sector detected (Banks - Regional). Using Justified P/B via ROE spread model.",
         "confidence": "high",
-        "intrinsic_value": 861.8687999801721,
-        "market_divergence_pct": -0.47124613498148954,
+        "intrinsic_value": 861.8824905699339,
+        "market_divergence_pct": -0.47123773584666634,
         "diverges_materially": true,
         "dcf": null,
         "residual_income": null,
         "excess_return": null,
         "financial": {
-          "justified_pb": 1.6504078266243076,
-          "intrinsic_value": 861.8687999801721,
-          "pb_model_value": 809.4703136853365,
-          "book_value_per_share": 490.466841363084,
-          "total_book_value_per_share": 505.1457053733102,
+          "justified_pb": 1.6504632407576212,
+          "intrinsic_value": 861.8824905699339,
+          "pb_model_value": 809.4756915443288,
+          "book_value_per_share": 490.4536323830822,
+          "total_book_value_per_share": 505.13210107031244,
           "book_basis": "tangible_reported",
           "cost_of_equity": 0.12357020038426442,
-          "roe": 0.17142083452050863,
+          "roe": 0.17142491134940063,
           "roe_basis": "forward_normalized",
           "trailing_roe": 0.16351516717074968,
-          "forward_roe": 0.17142083452050863,
+          "forward_roe": 0.17142491134940063,
           "forward_eps": 98.2408,
-          "projected_tangible_book_per_share": 573.0971983352849,
+          "projected_tangible_book_per_share": 573.083568932197,
           "valuation_method": "two_stage_ri",
-          "single_stage_value": 809.4703136853365,
+          "single_stage_value": 809.4756915443288,
           "explicit_years": 5,
           "fade_years": 5,
-          "terminal_rote": 0.14749551745238654,
-          "terminal_value_share": 0.21047941344594823,
-          "implied_exit_ptbv": 1.3252039133121538,
-          "implied_ptbv": 1.7572417282785193,
+          "terminal_rote": 0.14749755586683252,
+          "terminal_value_share": 0.21049241729918503,
+          "implied_exit_ptbv": 1.3252316203788106,
+          "implied_ptbv": 1.757316968746063,
           "growth_rate": 0.05,
-          "retention_ratio": 0.8411002045199243,
-          "roe_ke_spread": 0.04785063413624421,
-          "shares_outstanding": 7187241460.0,
+          "retention_ratio": 0.8410959250038147,
+          "roe_ke_spread": 0.047854710965136216,
+          "shares_outstanding": 7187435028.0,
           "sensitivity_roe_labels": [
             0.1314,
             0.1514,
@@ -1996,12 +1996,12 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 469.6885180217468,
+          "low": 469.67586863198505,
           "high": 1076.34116999,
-          "median": 773.0148440058734,
+          "median": 773.0085193109926,
           "implied_pe": 1076.34116999,
           "implied_ev_ebitda": null,
-          "implied_pb": 469.6885180217468,
+          "implied_pb": 469.67586863198505,
           "implied_ev_sales": null
         },
         "comps": [
@@ -2016,7 +2016,7 @@
           {
             "ticker": "AXISBANK.NS",
             "name": "Axis Bank Ltd.",
-            "pe": 14.790872,
+            "pe": 14.5392885,
             "ev_ebitda": null,
             "pb": 1.8754678,
             "ev_sales": 7.732
@@ -2061,11 +2061,11 @@
           "accruals_ratio": -0.0047213717218648095,
           "cfo_ebitda_ratio": 0.0,
           "earnings_quality_flags": [],
-          "implied_revenue_cagr": 0.11372322389206858,
-          "dcf_vs_price_gap_pct": -0.47124613498148954,
-          "adjusted_dcf_value": 861.8687999801721,
-          "blended_value": 861.8687999801721,
-          "blended_upside_pct": -0.47124613498148954,
+          "implied_revenue_cagr": 0.11372163542744064,
+          "dcf_vs_price_gap_pct": -0.47123773584666634,
+          "adjusted_dcf_value": 861.8824905699339,
+          "blended_value": 861.8824905699339,
+          "blended_upside_pct": -0.47123773584666634,
           "narrative_bullets": [],
           "diverges_materially": false
         },
@@ -2076,11 +2076,11 @@
         "broker_recommendation": "strong_buy",
         "broker_analyst_count": 41,
         "broker_upside_pct": 0.10216969325153369,
-        "model_vs_broker_pct": -0.5202609287335576
+        "model_vs_broker_pct": -0.5202533081875794
       }
     },
     "SBIN.NS": {
-      "data_as_of": "2026-12-26T10:26:43Z",
+      "data_as_of": "2026-12-27T10:36:02Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -2098,8 +2098,8 @@
         },
         "news": {
           "source": "Google News RSS",
-          "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:43Z"
+          "headline_count": 0,
+          "sourced_at": "2026-12-27T10:36:02Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -2177,7 +2177,7 @@
         "reason": "Intrinsic value implies -33% downside, beyond the \u221220% margin required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Negative (weak, headline-only signal)"
+          "News sentiment: No signal (limited coverage)"
         ]
       },
       "narrative": {
@@ -3028,7 +3028,7 @@
           {
             "ticker": "AXISBANK.NS",
             "name": "Axis Bank Ltd.",
-            "pe": 14.790872,
+            "pe": 14.5392885,
             "ev_ebitda": null,
             "pb": 1.8754678,
             "ev_sales": 7.732
@@ -3094,7 +3094,7 @@
       }
     },
     "AXISBANK.NS": {
-      "data_as_of": "2026-12-26T10:26:45Z",
+      "data_as_of": "2026-12-27T10:36:04Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -3113,7 +3113,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:45Z"
+          "sourced_at": "2026-12-27T10:36:04Z"
         },
         "disclosures": []
       },
@@ -3126,22 +3126,22 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 894.422758571738,
-        "upside_pct": -0.3580544329493016,
-        "bear_value": 760.2593447859773,
-        "bull_value": 1028.5861723574985,
+        "target_price": 897.196579775738,
+        "upside_pct": -0.356063604553407,
+        "bear_value": 762.6170928093773,
+        "bull_value": 1031.7760667420987,
         "primary_model": "financial",
         "primary_value": 1009.6586188320525,
         "secondary_model": "Peer-multiple median",
-        "secondary_value": 721.5689681812662,
-        "blended_value": 894.422758571738,
+        "secondary_value": 728.5035211912661,
+        "blended_value": 897.196579775738,
         "confidence_score": 30,
         "confidence_components": [
           {
             "name": "Model agreement (\u226415% divergence)",
             "points": 0,
             "max_points": 20,
-            "detail": "primary \u20b91,010 vs secondary \u20b9722"
+            "detail": "primary \u20b91,010 vs secondary \u20b9729"
           },
           {
             "name": "5 years of clean financial data",
@@ -3183,7 +3183,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.3580544329493016,
+        "upside_pct": -0.356063604553407,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -36% downside, beyond the \u221220% margin required at Amber quality.",
@@ -3193,15 +3193,15 @@
         ]
       },
       "narrative": {
-        "one_line_view": "AXISBANK.NS \u2014 SELL (medium conviction). Blended fair value \u20b9894 (Justified P/B (financial) \u20b91,010; Peer-multiple median \u20b9722), 36% below the \u20b91,393 price. The call clears the 20% margin of safety required at Amber earnings quality.",
+        "one_line_view": "AXISBANK.NS \u2014 SELL (medium conviction). Blended fair value \u20b9897 (Justified P/B (financial) \u20b91,010; Peer-multiple median \u20b9729), 36% below the \u20b91,393 price. The call clears the 20% margin of safety required at Amber earnings quality.",
         "approach": "Approach \u2014 Financial Services \u2014 Financial sector detected (Banks - Regional). Using Justified P/B via ROE spread model. Cash flows are discounted at a 12.4% cost of equity, built up from a 4.6% risk-free rate, a 7.0% equity risk premium and a beta of 1.03. The bridge runs Book value / share \u2192 Justified P/B multiple \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,010 per share.",
         "what_drives_value": "What drives value \u2014 the valuation is most sensitive to Ke, then ROE, then Terminal g. Flexing Ke across its range moves intrinsic value by about \u20b9464 per share.",
         "what_it_hinges_on": "What it hinges on \u2014 across a Ke band of 10.4%\u201313.4% and terminal growth of 4.0%\u20136.0% intrinsic value ranges from \u20b9817 (high Ke, low growth) to \u20b91,424 (low Ke, high growth) \u2014 against today's \u20b91,393.",
         "earnings_quality": "Earnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.",
         "risks": "Risks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage.",
         "what_would_change_the_view": "What would change the view \u2014 the view turns more constructive if Ke improves, or on an earnings-quality upgrade above Amber.",
-        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,609 (range \u20b91,450\u2013\u20b91,870) across 40 analysts, rated 'strong_buy'; the model's \u20b9894 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
-        "thesis": "AXISBANK.NS \u2014 SELL (medium conviction). Blended fair value \u20b9894 (Justified P/B (financial) \u20b91,010; Peer-multiple median \u20b9722), 36% below the \u20b91,393 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Financial Services \u2014 Financial sector detected (Banks - Regional). Using Justified P/B via ROE spread model. Cash flows are discounted at a 12.4% cost of equity, built up from a 4.6% risk-free rate, a 7.0% equity risk premium and a beta of 1.03. The bridge runs Book value / share \u2192 Justified P/B multiple \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,010 per share.\n\nWhat drives value \u2014 the valuation is most sensitive to Ke, then ROE, then Terminal g. Flexing Ke across its range moves intrinsic value by about \u20b9464 per share.\n\nWhat it hinges on \u2014 across a Ke band of 10.4%\u201313.4% and terminal growth of 4.0%\u20136.0% intrinsic value ranges from \u20b9817 (high Ke, low growth) to \u20b91,424 (low Ke, high growth) \u2014 against today's \u20b91,393.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage.\n\nWhat would change the view \u2014 the view turns more constructive if Ke improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,609 (range \u20b91,450\u2013\u20b91,870) across 40 analysts, rated 'strong_buy'; the model's \u20b9894 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,609 (range \u20b91,450\u2013\u20b91,870) across 40 analysts, rated 'strong_buy'; the model's \u20b9897 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "thesis": "AXISBANK.NS \u2014 SELL (medium conviction). Blended fair value \u20b9897 (Justified P/B (financial) \u20b91,010; Peer-multiple median \u20b9729), 36% below the \u20b91,393 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Financial Services \u2014 Financial sector detected (Banks - Regional). Using Justified P/B via ROE spread model. Cash flows are discounted at a 12.4% cost of equity, built up from a 4.6% risk-free rate, a 7.0% equity risk premium and a beta of 1.03. The bridge runs Book value / share \u2192 Justified P/B multiple \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,010 per share.\n\nWhat drives value \u2014 the valuation is most sensitive to Ke, then ROE, then Terminal g. Flexing Ke across its range moves intrinsic value by about \u20b9464 per share.\n\nWhat it hinges on \u2014 across a Ke band of 10.4%\u201313.4% and terminal growth of 4.0%\u20136.0% intrinsic value ranges from \u20b9817 (high Ke, low growth) to \u20b91,424 (low Ke, high growth) \u2014 against today's \u20b91,393.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 1/5 \u2014 fundamentally weak across profitability/leverage.\n\nWhat would change the view \u2014 the view turns more constructive if Ke improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,609 (range \u20b91,450\u2013\u20b91,870) across 40 analysts, rated 'strong_buy'; the model's \u20b9897 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
         "generator": "deterministic-template-v1"
       },
       "quality": {
@@ -4035,9 +4035,9 @@
         "path_to_breakeven": null,
         "relative": {
           "low": 641.6227295625323,
-          "high": 801.5152068,
-          "median": 721.5689681812662,
-          "implied_pe": 801.5152068,
+          "high": 815.38431282,
+          "median": 728.5035211912661,
+          "implied_pe": 815.38431282,
           "implied_ev_ebitda": null,
           "implied_pb": 641.6227295625323,
           "implied_ev_sales": null
@@ -4118,7 +4118,7 @@
       }
     },
     "KOTAKBANK.NS": {
-      "data_as_of": "2026-12-26T10:26:48Z",
+      "data_as_of": "2026-12-27T10:36:07Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -4137,7 +4137,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:48Z"
+          "sourced_at": "2026-12-27T10:36:07Z"
         },
         "disclosures": []
       },
@@ -5111,7 +5111,7 @@
           {
             "ticker": "AXISBANK.NS",
             "name": "Axis Bank Ltd.",
-            "pe": 14.790872,
+            "pe": 14.5392885,
             "ev_ebitda": null,
             "pb": 1.8754678,
             "ev_sales": 7.732
@@ -5175,7 +5175,7 @@
       }
     },
     "TCS.NS": {
-      "data_as_of": "2026-12-26T10:26:57Z",
+      "data_as_of": "2026-12-27T10:36:14Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -5194,7 +5194,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:56Z"
+          "sourced_at": "2026-12-27T10:36:14Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -5272,7 +5272,7 @@
         "reason": "Intrinsic value implies +84% upside, clearing the 20% margin of safety required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Negative (weak, headline-only signal)"
+          "News sentiment: Mildly negative (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -5662,26 +5662,26 @@
         "equity_weight": 0.0,
         "debt_weight": 1.0,
         "beta": {
-          "raw_regression_beta": 0.7779278511696451,
+          "raw_regression_beta": 0.7779272610241925,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.8512116602836624,
+          "blume_beta": 0.8512112648862091,
           "bottom_up_beta": null,
           "avg_unlevered_beta": null,
           "unlevered_peer_betas": [],
           "target_debt_to_equity": null,
           "peer_count": 5,
-          "beta_used": 0.8512116602836624,
+          "beta_used": 0.8512112648862091,
           "beta_used_source": "blume_regression"
         },
         "cost_of_equity": {
-          "capm_ke": 0.11598481621985636,
+          "capm_ke": 0.11598478854203464,
           "capm_ke_bottom_up": null,
-          "beta_used": 0.8512116602836624,
+          "beta_used": 0.8512112648862091,
           "size_premium": 0.01,
           "implied_ke": 0.07772000000000001,
           "implied_method": "gordon",
-          "implied_gap": -0.03826481621985635,
+          "implied_gap": -0.03826478854203463,
           "gordon_implied_ke": 0.07772000000000001,
           "rim_implied_ke": 0.1039132904034401
         },
@@ -5865,10 +5865,10 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 4064.69981988,
+          "low": 4073.0264561000004,
           "high": 14985.520721881547,
           "median": 4545.793300551008,
-          "implied_pe": 4064.69981988,
+          "implied_pe": 4073.0264561000004,
           "implied_ev_ebitda": 14985.520721881547,
           "implied_pb": 4545.793300551008,
           "implied_ev_sales": null
@@ -5877,9 +5877,9 @@
           {
             "ticker": "BSOFT.NS",
             "name": "Birlasoft Ltd.",
-            "pe": 12.139588,
+            "pe": 12.233409,
             "ev_ebitda": 5.575,
-            "pb": 1.7112241,
+            "pb": 1.7244493,
             "ev_sales": 0.904
           },
           {
@@ -5901,9 +5901,9 @@
           {
             "ticker": "FSL.NS",
             "name": "Firstsource Solutions Ltd.",
-            "pe": 28.492218,
+            "pe": 28.550585,
             "ev_ebitda": 15.413,
-            "pb": 4.148725,
+            "pb": 4.1572237,
             "ev_sales": 2.15
           },
           {
@@ -5927,7 +5927,7 @@
       }
     },
     "INFY.NS": {
-      "data_as_of": "2026-12-26T10:26:59Z",
+      "data_as_of": "2026-12-27T10:36:17Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -5946,7 +5946,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:26:59Z"
+          "sourced_at": "2026-12-27T10:36:16Z"
         },
         "disclosures": []
       },
@@ -5959,15 +5959,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 640.1121437983599,
-        "upside_pct": -0.40921814139514545,
-        "bear_value": 544.0953222286058,
-        "bull_value": 736.1289653681138,
+        "target_price": 640.0552447988713,
+        "upside_pct": -0.4092706554694312,
+        "bear_value": 544.0469580790406,
+        "bull_value": 736.0635315187019,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 640.1121437983599,
-        "blended_value": 640.1121437983599,
+        "secondary_value": 640.0552447988713,
+        "blended_value": 640.0552447988713,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -6016,7 +6016,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.40921814139514545,
+        "upside_pct": -0.4092706554694312,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -41% downside, beyond the \u221220% margin required at Amber quality.",
@@ -6402,7 +6402,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.1272377045537507,
+        "wacc": 0.12724310060024838,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -6412,32 +6412,32 @@
         "equity_weight": 0.9797323569066118,
         "debt_weight": 0.020267643093388226,
         "beta": {
-          "raw_regression_beta": 0.6610853573410773,
+          "raw_regression_beta": 0.6610851491993698,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.7729271894185219,
-          "bottom_up_beta": 1.1103354273717003,
-          "avg_unlevered_beta": 1.0933715613593087,
+          "blume_beta": 0.7729270499635779,
+          "bottom_up_beta": 1.110414108429844,
+          "avg_unlevered_beta": 1.0934490403168122,
           "unlevered_peer_betas": [
-            1.2223710395573055,
-            1.073242429400688,
-            1.428593210211232,
-            1.1446461935361885,
-            0.5980049340911291
+            1.2225292514729924,
+            1.073242762062358,
+            1.4285934465248997,
+            1.14487439617932,
+            0.5980053453444905
           ],
           "target_debt_to_equity": 0.020686918167509435,
           "peer_count": 5,
-          "beta_used": 1.1103354273717003,
+          "beta_used": 1.110414108429844,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.12912347991601905,
-          "capm_ke_bottom_up": 0.12912347991601905,
-          "beta_used": 1.1103354273717003,
+          "capm_ke": 0.1291289875900891,
+          "capm_ke_bottom_up": 0.1291289875900891,
+          "beta_used": 1.110414108429844,
           "size_premium": 0.005,
           "implied_ke": 0.10540395022104625,
           "implied_method": "residual_income",
-          "implied_gap": -0.023719529694972805,
+          "implied_gap": -0.023725037369042842,
           "gordon_implied_ke": 0.050503164536000004,
           "rim_implied_ke": 0.10540395022104625
         },
@@ -6628,8 +6628,8 @@
         "relative": {
           "low": 969.9951526334303,
           "high": 2350.2434093250195,
-          "median": 2139.7655718,
-          "implied_pe": 2139.7655718,
+          "median": 2144.1489335,
+          "implied_pe": 2144.1489335,
           "implied_ev_ebitda": 2350.2434093250195,
           "implied_pb": 969.9951526334303,
           "implied_ev_sales": null
@@ -6638,9 +6638,9 @@
           {
             "ticker": "BSOFT.NS",
             "name": "Birlasoft Ltd.",
-            "pe": 12.139588,
+            "pe": 12.233409,
             "ev_ebitda": 5.575,
-            "pb": 1.7112241,
+            "pb": 1.7244493,
             "ev_sales": 0.904
           },
           {
@@ -6662,9 +6662,9 @@
           {
             "ticker": "FSL.NS",
             "name": "Firstsource Solutions Ltd.",
-            "pe": 28.492218,
+            "pe": 28.550585,
             "ev_ebitda": 15.413,
-            "pb": 4.148725,
+            "pb": 4.1572237,
             "ev_sales": 2.15
           },
           {
@@ -6688,7 +6688,7 @@
       }
     },
     "WIPRO.NS": {
-      "data_as_of": "2026-12-26T10:27:02Z",
+      "data_as_of": "2026-12-27T10:36:19Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -6707,7 +6707,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:01Z"
+          "sourced_at": "2026-12-27T10:36:18Z"
         },
         "disclosures": []
       },
@@ -6720,15 +6720,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 126.97231452070953,
-        "upside_pct": -0.30284788601158774,
-        "bear_value": 107.9264673426031,
-        "bull_value": 146.01816169881596,
+        "target_price": 126.96299719830128,
+        "upside_pct": -0.30289904354965524,
+        "bear_value": 107.91854761855609,
+        "bull_value": 146.00744677804647,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 126.97231452070953,
-        "blended_value": 126.97231452070953,
+        "secondary_value": 126.96299719830128,
+        "blended_value": 126.96299719830128,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -6777,7 +6777,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.30284788601158774,
+        "upside_pct": -0.30289904354965524,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -30% downside, beyond the \u221220% margin required at Amber quality.",
@@ -7163,7 +7163,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.12430277199053065,
+        "wacc": 0.12430806833532766,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -7173,32 +7173,32 @@
         "equity_weight": 0.9061996168663141,
         "debt_weight": 0.09380038313368587,
         "beta": {
-          "raw_regression_beta": 0.7831147933272724,
+          "raw_regression_beta": 0.7831147340804222,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.8546869115292726,
-          "bottom_up_beta": 1.1782524221438504,
-          "avg_unlevered_beta": 1.0933715613593087,
+          "blume_beta": 0.8546868718338829,
+          "bottom_up_beta": 1.1783359159647708,
+          "avg_unlevered_beta": 1.0934490403168122,
           "unlevered_peer_betas": [
-            1.2223710395573055,
-            1.073242429400688,
-            1.428593210211232,
-            1.1446461935361885,
-            0.5980049340911291
+            1.2225292514729924,
+            1.073242762062358,
+            1.4285934465248997,
+            1.14487439617932,
+            0.5980053453444905
           ],
           "target_debt_to_equity": 0.10350962568054545,
           "peer_count": 5,
-          "beta_used": 1.1782524221438504,
+          "beta_used": 1.1783359159647708,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.13387766955006955,
-          "capm_ke_bottom_up": 0.13387766955006955,
-          "beta_used": 1.1782524221438504,
+          "capm_ke": 0.13388351411753396,
+          "capm_ke_bottom_up": 0.13388351411753396,
+          "beta_used": 1.1783359159647708,
           "size_premium": 0.005,
           "implied_ke": 0.09490537730000001,
           "implied_method": "gordon",
-          "implied_gap": -0.03897229225006954,
+          "implied_gap": -0.038978136817533954,
           "gordon_implied_ke": 0.09490537730000001,
           "rim_implied_ke": 0.09825340239641069
         },
@@ -7387,10 +7387,10 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 362.70593514,
+          "low": 363.44894705,
           "high": 398.4029225610327,
           "median": 386.6059148688395,
-          "implied_pe": 362.70593514,
+          "implied_pe": 363.44894705,
           "implied_ev_ebitda": 398.4029225610327,
           "implied_pb": 386.6059148688395,
           "implied_ev_sales": null
@@ -7399,9 +7399,9 @@
           {
             "ticker": "BSOFT.NS",
             "name": "Birlasoft Ltd.",
-            "pe": 12.139588,
+            "pe": 12.233409,
             "ev_ebitda": 5.575,
-            "pb": 1.7112241,
+            "pb": 1.7244493,
             "ev_sales": 0.904
           },
           {
@@ -7423,9 +7423,9 @@
           {
             "ticker": "FSL.NS",
             "name": "Firstsource Solutions Ltd.",
-            "pe": 28.492218,
+            "pe": 28.550585,
             "ev_ebitda": 15.413,
-            "pb": 4.148725,
+            "pb": 4.1572237,
             "ev_sales": 2.15
           },
           {
@@ -7449,7 +7449,7 @@
       }
     },
     "HCLTECH.NS": {
-      "data_as_of": "2026-12-26T10:27:04Z",
+      "data_as_of": "2026-12-27T10:36:21Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -7468,7 +7468,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:04Z"
+          "sourced_at": "2026-12-27T10:36:21Z"
         },
         "disclosures": []
       },
@@ -7481,15 +7481,15 @@
       },
       "conviction": {
         "rating": "BUY",
-        "target_price": 73597.98677208883,
-        "upside_pct": 51.79626023822728,
-        "bear_value": 62558.288756275506,
-        "bull_value": 84637.68478790215,
+        "target_price": 73597.9546057495,
+        "upside_pct": 51.79623716337841,
+        "bear_value": 62558.26141488708,
+        "bull_value": 84637.64779661193,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 73597.98677208883,
-        "blended_value": 73597.98677208883,
+        "secondary_value": 73597.9546057495,
+        "blended_value": 73597.9546057495,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -7538,7 +7538,7 @@
         "action": "BUY",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": 51.79626023822728,
+        "upside_pct": 51.79623716337841,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies +5180% upside, clearing the 20% margin of safety required at Amber quality.",
@@ -7924,7 +7924,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.10887891896722708,
+        "wacc": 0.10887892695082765,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -7934,32 +7934,32 @@
         "equity_weight": 0.4138684177251896,
         "debt_weight": 0.5861315822748103,
         "beta": {
-          "raw_regression_beta": 0.598079584936272,
+          "raw_regression_beta": 0.5980799962409714,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 500 (^CRSLDX)",
-          "blume_beta": 0.7307133219073023,
-          "bottom_up_beta": 2.1963235303729194,
-          "avg_unlevered_beta": 1.0650544579966463,
+          "blume_beta": 0.7307135974814509,
+          "bottom_up_beta": 2.19646684702958,
+          "avg_unlevered_beta": 1.0651239559745036,
           "unlevered_peer_betas": [
-            1.2223710395573055,
-            1.073242429400688,
-            1.428593210211232,
-            1.1446461935361885,
-            0.45641941727781843
+            1.2225292514729924,
+            1.073242762062358,
+            1.4285934465248997,
+            1.14487439617932,
+            0.4563799236329476
           ],
           "target_debt_to_equity": 1.416226890412315,
           "peer_count": 5,
-          "beta_used": 0.7307133219073023,
+          "beta_used": 0.7307135974814509,
           "beta_used_source": "blume_regression"
         },
         "cost_of_equity": {
-          "capm_ke": 0.10254993253351118,
-          "capm_ke_bottom_up": 0.20514264712610436,
-          "beta_used": 0.7307133219073023,
+          "capm_ke": 0.10254995182370158,
+          "capm_ke_bottom_up": 0.2051526792920706,
+          "beta_used": 0.7307135974814509,
           "size_premium": 0.005,
           "implied_ke": 0.08900200522473627,
           "implied_method": "residual_income",
-          "implied_gap": -0.01354792730877491,
+          "implied_gap": -0.013547946598965313,
           "gordon_implied_ke": 0.05045242106,
           "rim_implied_ke": 0.08900200522473627
         },
@@ -8150,21 +8150,21 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 1925.7890146200002,
+          "low": 1929.7340401500003,
           "high": 149806.61190463888,
-          "median": 107067.60317119105,
-          "implied_pe": 1925.7890146200002,
+          "median": 107286.93210696556,
+          "implied_pe": 1929.7340401500003,
           "implied_ev_ebitda": 149806.61190463888,
-          "implied_pb": 107067.60317119105,
+          "implied_pb": 107286.93210696556,
           "implied_ev_sales": null
         },
         "comps": [
           {
             "ticker": "BSOFT.NS",
             "name": "Birlasoft Ltd.",
-            "pe": 12.139588,
+            "pe": 12.233409,
             "ev_ebitda": 5.575,
-            "pb": 1.7112241,
+            "pb": 1.7244493,
             "ev_sales": 0.904
           },
           {
@@ -8186,17 +8186,17 @@
           {
             "ticker": "FSL.NS",
             "name": "Firstsource Solutions Ltd.",
-            "pe": 28.492218,
+            "pe": 28.550585,
             "ev_ebitda": 15.413,
-            "pb": 4.148725,
+            "pb": 4.1572237,
             "ev_sales": 2.15
           },
           {
             "ticker": "HEXT.NS",
             "name": "Hexaware Technologies Ltd.",
-            "pe": 20.650461,
+            "pe": 20.543144,
             "ev_ebitda": 11.523,
-            "pb": 3.9870944,
+            "pb": 3.9663744,
             "ev_sales": 1.851
           }
         ],
@@ -8212,7 +8212,7 @@
       }
     },
     "LT.NS": {
-      "data_as_of": "2026-12-26T10:27:13Z",
+      "data_as_of": "2026-12-27T10:36:28Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -8231,7 +8231,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:12Z"
+          "sourced_at": "2026-12-27T10:36:28Z"
         },
         "disclosures": []
       },
@@ -8244,22 +8244,22 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 3283.128350923984,
-        "upside_pct": -0.2220074997810465,
-        "bear_value": 2790.6590982853863,
-        "bull_value": 3775.5976035625813,
+        "target_price": 3280.362717571984,
+        "upside_pct": -0.22266286313460093,
+        "bear_value": 2788.308309936186,
+        "bull_value": 3772.4171252077813,
         "primary_model": "sotp",
         "primary_value": 3662.588938099973,
         "secondary_model": "Peer-multiple median",
-        "secondary_value": 2713.9374701599995,
-        "blended_value": 3283.128350923984,
+        "secondary_value": 2707.0233867800002,
+        "blended_value": 3280.362717571984,
         "confidence_score": 30,
         "confidence_components": [
           {
             "name": "Model agreement (\u226415% divergence)",
             "points": 0,
             "max_points": 20,
-            "detail": "primary \u20b93,663 vs secondary \u20b92,714"
+            "detail": "primary \u20b93,663 vs secondary \u20b92,707"
           },
           {
             "name": "5 years of clean financial data",
@@ -8301,7 +8301,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.2220074997810465,
+        "upside_pct": -0.22266286313460093,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -22% downside, beyond the \u221220% margin required at Amber quality.",
@@ -8311,15 +8311,15 @@
         ]
       },
       "narrative": {
-        "one_line_view": "LT.NS \u2014 SELL (medium conviction). Blended fair value \u20b93,283 (Sum-of-the-parts \u20b93,663; Peer-multiple median \u20b92,714), 22% below the \u20b94,220 price. The call clears the 20% margin of safety required at Amber earnings quality.",
+        "one_line_view": "LT.NS \u2014 SELL (medium conviction). Blended fair value \u20b93,280 (Sum-of-the-parts \u20b93,663; Peer-multiple median \u20b92,707), 22% below the \u20b94,220 price. The call clears the 20% margin of safety required at Amber earnings quality.",
         "approach": "Approach \u2014 Industrials \u2014 Conglomerate detected (LT). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Infrastructure Projects \u2192 Segment EV: IT & Technology Services \u2192 Segment EV: Financial Services \u2192 Segment EV: Others (Realty, Defence, Power) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b93,663 per share.",
         "what_drives_value": "What drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b91,339 per share.",
         "what_it_hinges_on": "What it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.",
         "earnings_quality": "Earnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 5/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.",
         "risks": "Risks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 5/6 \u2014 mixed fundamental strength.",
         "what_would_change_the_view": "What would change the view \u2014 the view turns more constructive if Segment multiples improves, or on an earnings-quality upgrade above Amber.",
-        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b94,553 (range \u20b93,450\u2013\u20b95,185) across 28 analysts, rated 'strong_buy'; the model's \u20b93,283 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
-        "thesis": "LT.NS \u2014 SELL (medium conviction). Blended fair value \u20b93,283 (Sum-of-the-parts \u20b93,663; Peer-multiple median \u20b92,714), 22% below the \u20b94,220 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Industrials \u2014 Conglomerate detected (LT). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Infrastructure Projects \u2192 Segment EV: IT & Technology Services \u2192 Segment EV: Financial Services \u2192 Segment EV: Others (Realty, Defence, Power) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b93,663 per share.\n\nWhat drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b91,339 per share.\n\nWhat it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 5/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 5/6 \u2014 mixed fundamental strength.\n\nWhat would change the view \u2014 the view turns more constructive if Segment multiples improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b94,553 (range \u20b93,450\u2013\u20b95,185) across 28 analysts, rated 'strong_buy'; the model's \u20b93,283 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b94,553 (range \u20b93,450\u2013\u20b95,185) across 28 analysts, rated 'strong_buy'; the model's \u20b93,280 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "thesis": "LT.NS \u2014 SELL (medium conviction). Blended fair value \u20b93,280 (Sum-of-the-parts \u20b93,663; Peer-multiple median \u20b92,707), 22% below the \u20b94,220 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Industrials \u2014 Conglomerate detected (LT). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Infrastructure Projects \u2192 Segment EV: IT & Technology Services \u2192 Segment EV: Financial Services \u2192 Segment EV: Others (Realty, Defence, Power) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b93,663 per share.\n\nWhat drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b91,339 per share.\n\nWhat it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 5/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 5/6 \u2014 mixed fundamental strength.\n\nWhat would change the view \u2014 the view turns more constructive if Segment multiples improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b94,553 (range \u20b93,450\u2013\u20b95,185) across 28 analysts, rated 'strong_buy'; the model's \u20b93,280 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
         "generator": "deterministic-template-v1"
       },
       "quality": {
@@ -8689,7 +8689,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.11617851763122694,
+        "wacc": 0.11617357338852925,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -8703,28 +8703,28 @@
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
           "blume_beta": 1.2008922980707375,
-          "bottom_up_beta": 1.2294390964455095,
-          "avg_unlevered_beta": 1.058831301525715,
+          "bottom_up_beta": 1.2293532899703659,
+          "avg_unlevered_beta": 1.058757402312636,
           "unlevered_peer_betas": [
-            0.7266004283822972,
-            0.9801060515984258,
-            1.1266088326422619,
-            1.371750829105997,
-            1.0890903658995932
+            0.726560616831853,
+            0.9800538166053182,
+            1.126608092210161,
+            1.3716317162281129,
+            1.0889327696877358
           ],
           "target_debt_to_equity": 0.2148378684737391,
           "peer_count": 5,
-          "beta_used": 1.2294390964455095,
+          "beta_used": 1.2293532899703659,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.1374607367511857,
-          "capm_ke_bottom_up": 0.1374607367511857,
-          "beta_used": 1.2294390964455095,
+          "capm_ke": 0.13745473029792563,
+          "capm_ke_bottom_up": 0.13745473029792563,
+          "beta_used": 1.2293532899703659,
           "size_premium": 0.005,
           "implied_ke": 0.07506408619164498,
           "implied_method": "residual_income",
-          "implied_gap": -0.06239665055954072,
+          "implied_gap": -0.062390644106280646,
           "gordon_implied_ke": 0.05945,
           "rim_implied_ke": 0.07506408619164498
         },
@@ -8751,7 +8751,7 @@
         },
         "bridge": {
           "model": "sotp",
-          "wacc": 0.11617851763122694,
+          "wacc": 0.11617357338852925,
           "shares": 1375916087.0,
           "value_per_share": 3662.588938099973,
           "reported_value_per_share": 3662.588938099973,
@@ -9107,53 +9107,53 @@
         },
         "path_to_breakeven": null,
         "relative": {
-          "low": 2099.603843210825,
+          "low": 2096.248616474676,
           "high": 3064.9928720544135,
-          "median": 2713.9374701599995,
-          "implied_pe": 2713.9374701599995,
+          "median": 2707.0233867800002,
+          "implied_pe": 2707.0233867800002,
           "implied_ev_ebitda": 3064.9928720544135,
-          "implied_pb": 2099.603843210825,
+          "implied_pb": 2096.248616474676,
           "implied_ev_sales": null
         },
         "comps": [
           {
             "ticker": "AFCONS.NS",
             "name": "Afcons Infrastructure Ltd.",
-            "pe": 87.64185,
+            "pe": 87.6279,
             "ev_ebitda": 14.637,
-            "pb": 1.2699065,
+            "pb": 1.2697043,
             "ev_sales": 1.016
           },
           {
             "ticker": "CEMPRO.NS",
             "name": "Cemindia Projects Ltd.",
-            "pe": 38.1238,
+            "pe": 38.04677,
             "ev_ebitda": 21.701,
-            "pb": 9.090671,
+            "pb": 9.072303,
             "ev_sales": 2.246
           },
           {
             "ticker": "ENGINERSIN.NS",
             "name": "Engineers India Ltd.",
-            "pe": 20.905388,
+            "pe": 20.852129,
             "ev_ebitda": 20.569,
-            "pb": 5.6117125,
+            "pb": 5.5974164,
             "ev_sales": 4.403
           },
           {
             "ticker": "IRCON.NS",
             "name": "IRCON International Ltd.",
-            "pe": 20.454721,
+            "pe": 20.44894,
             "ev_ebitda": 12.421,
-            "pb": 1.4789017,
+            "pb": 1.4784838,
             "ev_sales": 1.119
           },
           {
             "ticker": "KPIL.NS",
             "name": "Kalpataru Projects International Ltd.",
-            "pe": 18.932428,
+            "pe": 18.902174,
             "ev_ebitda": 10.474,
-            "pb": 2.6433196,
+            "pb": 2.6390955,
             "ev_sales": 0.834
           }
         ],
@@ -9169,7 +9169,7 @@
       }
     },
     "RELIANCE.NS": {
-      "data_as_of": "2026-12-26T10:27:21Z",
+      "data_as_of": "2026-12-27T10:36:36Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -9188,7 +9188,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:21Z"
+          "sourced_at": "2026-12-27T10:36:36Z"
         },
         "disclosures": []
       },
@@ -9201,22 +9201,22 @@
       },
       "conviction": {
         "rating": "BUY",
-        "target_price": 1555.892072040252,
-        "upside_pct": 0.266188209668174,
-        "bear_value": 1322.5082612342142,
-        "bull_value": 1789.2758828462897,
+        "target_price": 1555.4166321042521,
+        "upside_pct": 0.26580129565775734,
+        "bear_value": 1322.1041372886143,
+        "bull_value": 1788.7291269198897,
         "primary_model": "sotp",
         "primary_value": 1842.6866763337534,
         "secondary_model": "Peer-multiple median",
-        "secondary_value": 1125.7001656,
-        "blended_value": 1555.892072040252,
+        "secondary_value": 1124.5115657600002,
+        "blended_value": 1555.4166321042521,
         "confidence_score": 45,
         "confidence_components": [
           {
             "name": "Model agreement (\u226415% divergence)",
             "points": 0,
             "max_points": 20,
-            "detail": "primary \u20b91,843 vs secondary \u20b91,126"
+            "detail": "primary \u20b91,843 vs secondary \u20b91,125"
           },
           {
             "name": "5 years of clean financial data",
@@ -9258,7 +9258,7 @@
         "action": "BUY",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": 0.266188209668174,
+        "upside_pct": 0.26580129565775734,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies +27% upside, clearing the 20% margin of safety required at Amber quality.",
@@ -9268,15 +9268,15 @@
         ]
       },
       "narrative": {
-        "one_line_view": "RELIANCE.NS \u2014 BUY (medium conviction). Blended fair value \u20b91,556 (Sum-of-the-parts \u20b91,843; Peer-multiple median \u20b91,126), 27% above the \u20b91,229 price. The call clears the 20% margin of safety required at Amber earnings quality.",
+        "one_line_view": "RELIANCE.NS \u2014 BUY (medium conviction). Blended fair value \u20b91,555 (Sum-of-the-parts \u20b91,843; Peer-multiple median \u20b91,125), 27% above the \u20b91,229 price. The call clears the 20% margin of safety required at Amber earnings quality.",
         "approach": "Approach \u2014 Energy \u2014 Conglomerate detected (RELIANCE). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Jio Platforms (Telecom + Digital) \u2192 Segment EV: Reliance Retail \u2192 Segment EV: O2C (Oil-to-Chemicals) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,843 per share.",
         "what_drives_value": "What drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b9611 per share.",
         "what_it_hinges_on": "What it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.",
         "earnings_quality": "Earnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 4/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.",
         "risks": "Risks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 4/6 \u2014 mixed fundamental strength.",
         "what_would_change_the_view": "What would change the view \u2014 the thesis weakens if Segment multiples re-rates against it, or if earnings quality slips below Amber.",
-        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,610 (range \u20b91,280\u2013\u20b91,890) across 28 analysts, rated 'strong_buy'; the model's \u20b91,556 fair value sits below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
-        "thesis": "RELIANCE.NS \u2014 BUY (medium conviction). Blended fair value \u20b91,556 (Sum-of-the-parts \u20b91,843; Peer-multiple median \u20b91,126), 27% above the \u20b91,229 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Energy \u2014 Conglomerate detected (RELIANCE). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Jio Platforms (Telecom + Digital) \u2192 Segment EV: Reliance Retail \u2192 Segment EV: O2C (Oil-to-Chemicals) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,843 per share.\n\nWhat drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b9611 per share.\n\nWhat it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 4/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 4/6 \u2014 mixed fundamental strength.\n\nWhat would change the view \u2014 the thesis weakens if Segment multiples re-rates against it, or if earnings quality slips below Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,610 (range \u20b91,280\u2013\u20b91,890) across 28 analysts, rated 'strong_buy'; the model's \u20b91,556 fair value sits below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,610 (range \u20b91,280\u2013\u20b91,890) across 28 analysts, rated 'strong_buy'; the model's \u20b91,555 fair value sits below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "thesis": "RELIANCE.NS \u2014 BUY (medium conviction). Blended fair value \u20b91,555 (Sum-of-the-parts \u20b91,843; Peer-multiple median \u20b91,125), 27% above the \u20b91,229 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Energy \u2014 Conglomerate detected (RELIANCE). Using Sum-of-the-Parts valuation with segment-specific multiples. The bridge runs Segment EV: Jio Platforms (Telecom + Digital) \u2192 Segment EV: Reliance Retail \u2192 Segment EV: O2C (Oil-to-Chemicals) \u2192 Total enterprise value \u2192 Less: net debt \u2192 Equity value \u2192 Shares outstanding, arriving at an intrinsic value of \u20b91,843 per share.\n\nWhat drives value \u2014 the valuation is driven almost entirely by Segment multiples. Flexing Segment multiples across its range moves intrinsic value by about \u20b9611 per share.\n\nWhat it hinges on \u2014 SOTP is valued by segment EV/EBITDA multiples; a discount-rate \u00d7 terminal-growth grid is not meaningful. Scenarios vary the blended segment multiple (\u00b115%) instead.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (amber): Piotroski F = 4/6 \u2014 mixed fundamental strength; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality amber on Piotroski F-score \u2014 Piotroski F = 4/6 \u2014 mixed fundamental strength.\n\nWhat would change the view \u2014 the thesis weakens if Segment multiples re-rates against it, or if earnings quality slips below Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,610 (range \u20b91,280\u2013\u20b91,890) across 28 analysts, rated 'strong_buy'; the model's \u20b91,555 fair value sits below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
         "generator": "deterministic-template-v1"
       },
       "quality": {
@@ -9644,7 +9644,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.09902338984183096,
+        "wacc": 0.09901941386284384,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -9658,28 +9658,28 @@
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
           "blume_beta": 1.033454221747216,
-          "bottom_up_beta": 0.8411511852520187,
-          "avg_unlevered_beta": 0.7205102947153431,
+          "bottom_up_beta": 0.8410817049721223,
+          "avg_unlevered_beta": 0.7204507795439652,
           "unlevered_peer_betas": [
-            1.296246809054487,
-            0.9207951170714805,
-            0.34565248872107307,
-            0.22413605556227645,
-            0.8157210031673986
+            1.2959430727870644,
+            0.9207951084524562,
+            0.3456518157904084,
+            0.22414266787384035,
+            0.8157212328160569
           ],
           "target_debt_to_equity": 0.22325082916284658,
           "peer_count": 5,
-          "beta_used": 0.8411511852520187,
+          "beta_used": 0.8410817049721223,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.11028058296764132,
-          "capm_ke_bottom_up": 0.11028058296764132,
-          "beta_used": 0.8411511852520187,
+          "capm_ke": 0.11027571934804858,
+          "capm_ke_bottom_up": 0.11027571934804858,
+          "beta_used": 0.8410817049721223,
           "size_premium": 0.005,
           "implied_ke": 0.07134982220408771,
           "implied_method": "residual_income",
-          "implied_gap": -0.038930760763553604,
+          "implied_gap": -0.03892589714396087,
           "gordon_implied_ke": 0.055145,
           "rim_implied_ke": 0.07134982220408771
         },
@@ -9706,7 +9706,7 @@
         },
         "bridge": {
           "model": "sotp",
-          "wacc": 0.09902338984183096,
+          "wacc": 0.09901941386284384,
           "shares": 13532538722.0,
           "value_per_share": 1842.6866763337534,
           "reported_value_per_share": 1842.6866763337534,
@@ -10051,8 +10051,8 @@
         "relative": {
           "low": 1060.6362255277352,
           "high": 1673.5003080525455,
-          "median": 1125.7001656,
-          "implied_pe": 1125.7001656,
+          "median": 1124.5115657600002,
+          "implied_pe": 1124.5115657600002,
           "implied_ev_ebitda": 1673.5003080525455,
           "implied_pb": 1060.6362255277352,
           "implied_ev_sales": null
@@ -10061,9 +10061,9 @@
           {
             "ticker": "AEGISLOG.NS",
             "name": "Aegis Logistics Ltd.",
-            "pe": 39.73286,
+            "pe": 39.56905,
             "ev_ebitda": 27.901,
-            "pb": 8.317156,
+            "pb": 8.282866,
             "ev_sales": 6.428
           },
           {
@@ -10077,17 +10077,17 @@
           {
             "ticker": "CASTROLIND.NS",
             "name": "Castrol India Ltd.",
-            "pe": 18.55142,
+            "pe": 18.531832,
             "ev_ebitda": 12.497,
-            "pb": 9.829268,
+            "pb": 9.81889,
             "ev_sales": 2.722
           },
           {
             "ticker": "CHENNPETRO.NS",
             "name": "Chennai Petroleum Corporation Ltd.",
-            "pe": 3.0279448,
+            "pe": 3.0289896,
             "ev_ebitda": 2.205,
-            "pb": 1.2700938,
+            "pb": 1.270532,
             "ev_sales": 0.236
           },
           {
@@ -10111,7 +10111,7 @@
       }
     },
     "HINDUNILVR.NS": {
-      "data_as_of": "2026-12-26T10:27:30Z",
+      "data_as_of": "2026-12-27T10:36:43Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -10130,7 +10130,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:30Z"
+          "sourced_at": "2026-12-27T10:36:43Z"
         },
         "disclosures": []
       },
@@ -10143,15 +10143,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 1113.6010423557675,
-        "upside_pct": -0.47595245065610936,
-        "bear_value": 946.5608860024023,
-        "bull_value": 1280.6411987091326,
+        "target_price": 1113.5943407971174,
+        "upside_pct": -0.4759556043307682,
+        "bear_value": 946.5551896775497,
+        "bull_value": 1280.633491916685,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 1113.6010423557675,
-        "blended_value": 1113.6010423557675,
+        "secondary_value": 1113.5943407971174,
+        "blended_value": 1113.5943407971174,
         "confidence_score": 30,
         "confidence_components": [
           {
@@ -10200,13 +10200,13 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.47595245065610936,
+        "upside_pct": -0.4759556043307682,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -48% downside, beyond the \u221220% margin required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Negative (weak, headline-only signal)"
+          "News sentiment: Mildly negative (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -10586,7 +10586,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.10461141629384385,
+        "wacc": 0.10461172626464582,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -10596,32 +10596,32 @@
         "equity_weight": 0.9969317282855747,
         "debt_weight": 0.0030682717144252373,
         "beta": {
-          "raw_regression_beta": 0.6556950427495414,
+          "raw_regression_beta": 0.6556940836094043,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.7693156786421927,
-          "bottom_up_beta": 0.7559643373180133,
-          "avg_unlevered_beta": 0.7542233738858193,
+          "blume_beta": 0.769315036018301,
+          "bottom_up_beta": 0.755968779100924,
+          "avg_unlevered_beta": 0.7542278054394358,
           "unlevered_peer_betas": [
-            0.7480719321905112,
-            0.8032141635356207,
-            0.9435906467138983,
-            0.5238332599479715,
-            0.7524068670410952
+            0.7480718810120764,
+            0.8032142646660618,
+            0.9436118879149421,
+            0.5238333537145554,
+            0.7524076398895433
           ],
           "target_debt_to_equity": 0.0030777149802441836,
           "peer_count": 5,
-          "beta_used": 0.7559643373180133,
+          "beta_used": 0.755968779100924,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.10431750361226094,
-          "capm_ke_bottom_up": 0.10431750361226094,
-          "beta_used": 0.7559643373180133,
+          "capm_ke": 0.1043178145370647,
+          "capm_ke_bottom_up": 0.1043178145370647,
+          "beta_used": 0.755968779100924,
           "size_premium": 0.005,
           "implied_ke": 0.04278374455744499,
           "implied_method": "residual_income",
-          "implied_gap": -0.06153375905481595,
+          "implied_gap": -0.0615340699796197,
           "gordon_implied_ke": 0.04323427127286188,
           "rim_implied_ke": 0.04278374455744499
         },
@@ -10831,17 +10831,17 @@
           {
             "ticker": "EMAMILTD.NS",
             "name": "Emami Ltd.",
-            "pe": 23.28739,
+            "pe": 23.340178,
             "ev_ebitda": 17.071,
-            "pb": 5.9291277,
+            "pb": 5.942568,
             "ev_sales": 4.076
           },
           {
             "ticker": "GILLETTE.NS",
             "name": "Gillette India Ltd.",
-            "pe": 35.02646,
+            "pe": 35.069363,
             "ev_ebitda": 23.508,
-            "pb": 22.305368,
+            "pb": 22.332691,
             "ev_sales": 7.271
           },
           {
@@ -10865,7 +10865,7 @@
       }
     },
     "ITC.NS": {
-      "data_as_of": "2026-12-26T10:27:38Z",
+      "data_as_of": "2026-12-27T10:36:51Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -10884,7 +10884,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:38Z"
+          "sourced_at": "2026-12-27T10:36:51Z"
         },
         "disclosures": []
       },
@@ -11342,7 +11342,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.1070442509687371,
+        "wacc": 0.10703868408049368,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -11352,32 +11352,32 @@
         "equity_weight": 0.9973269441037016,
         "debt_weight": 0.002673055896298406,
         "beta": {
-          "raw_regression_beta": 0.5783517222297716,
+          "raw_regression_beta": 0.5783518599939632,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.717495653893947,
-          "bottom_up_beta": 0.7965607967066084,
-          "avg_unlevered_beta": 0.7949627901656091,
+          "blume_beta": 0.7174957461959555,
+          "bottom_up_beta": 0.7964810565818917,
+          "avg_unlevered_beta": 0.794883210010152,
           "unlevered_peer_betas": [
-            0.41991262830894716,
-            1.3198605783436688,
+            0.419958767759992,
+            1.3197750257925378,
             0.8104375982744725,
-            0.7701651672260714,
-            0.6544379786748853
+            0.7698008918359374,
+            0.6544437663878201
           ],
           "target_debt_to_equity": 0.002680220274907626,
           "peer_count": 5,
-          "beta_used": 0.7965607967066084,
+          "beta_used": 0.7964810565818917,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.1071592557694626,
-          "capm_ke_bottom_up": 0.1071592557694626,
-          "beta_used": 0.7965607967066084,
+          "capm_ke": 0.10715367396073244,
+          "capm_ke_bottom_up": 0.10715367396073244,
+          "beta_used": 0.7964810565818917,
           "size_premium": 0.005,
           "implied_ke": 0.07764067250000001,
           "implied_method": "gordon",
-          "implied_gap": -0.029518583269462592,
+          "implied_gap": -0.029513001460732435,
           "gordon_implied_ke": 0.07764067250000001,
           "rim_implied_ke": 0.0917934429757389
         },
@@ -11404,7 +11404,7 @@
         },
         "bridge": {
           "model": "sotp",
-          "wacc": 0.1070442509687371,
+          "wacc": 0.10703868408049368,
           "shares": 12532969381.0,
           "value_per_share": 429.69452779196894,
           "reported_value_per_share": 429.69452779196894,
@@ -11571,7 +11571,7 @@
         "change": -7.399993896484375,
         "change_pct": -0.024350095574549403,
         "week_52_low": 252.8,
-        "week_52_high": 407.15,
+        "week_52_high": 404.8,
         "market_cap": 3716025417728.0,
         "market_cap_usd": 39987360569.54697
       },
@@ -11760,29 +11760,29 @@
         },
         "path_to_breakeven": null,
         "relative": {
-          "low": 398.7899672097667,
-          "high": 729.8592851999999,
+          "low": 398.91753362410935,
+          "high": 730.0928067,
           "median": 711.597207723203,
-          "implied_pe": 729.8592851999999,
+          "implied_pe": 730.0928067,
           "implied_ev_ebitda": 711.597207723203,
-          "implied_pb": 398.7899672097667,
+          "implied_pb": 398.91753362410935,
           "implied_ev_sales": null
         },
         "comps": [
           {
             "ticker": "AWL.NS",
             "name": "AWL Agri Business Ltd.",
-            "pe": 17.152637,
+            "pe": 17.171717,
             "ev_ebitda": 8.905,
-            "pb": 1.8134679,
+            "pb": 1.815485,
             "ev_sales": 0.271
           },
           {
             "ticker": "ABDL.NS",
             "name": "Allied Blenders and Distillers Ltd.",
-            "pe": 103.93382,
+            "pe": 103.77451,
             "ev_ebitda": 44.802,
-            "pb": 14.434025,
+            "pb": 14.4119,
             "ev_sales": 6.041
           },
           {
@@ -11796,17 +11796,17 @@
           {
             "ticker": "BALRAMCHIN.NS",
             "name": "Balrampur Chini Mills Ltd.",
-            "pe": 31.72634,
+            "pe": 31.535067,
             "ev_ebitda": 18.965,
-            "pb": 2.8824391,
+            "pb": 2.8650615,
             "ev_sales": 2.226
           },
           {
             "ticker": "BIKAJI.NS",
             "name": "Bikaji Foods International Ltd.",
-            "pe": 48.335052,
+            "pe": 48.350517,
             "ev_ebitda": 30.366,
-            "pb": 6.89313,
+            "pb": 6.895335,
             "ev_sales": 3.763
           }
         ],
@@ -11822,7 +11822,7 @@
       }
     },
     "NESTLEIND.NS": {
-      "data_as_of": "2026-12-26T10:27:44Z",
+      "data_as_of": "2026-12-27T10:36:56Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -11841,7 +11841,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:44Z"
+          "sourced_at": "2026-12-27T10:36:56Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY21\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -11856,15 +11856,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 352.53305748854785,
-        "upside_pct": -0.7249059247065566,
-        "bear_value": 299.6530988652657,
-        "bull_value": 405.41301611183,
+        "target_price": 352.4363842393104,
+        "upside_pct": -0.7249813622791179,
+        "bear_value": 299.57092660341385,
+        "bull_value": 405.30184187520695,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 352.53305748854785,
-        "blended_value": 352.53305748854785,
+        "secondary_value": 352.4363842393104,
+        "blended_value": 352.4363842393104,
         "confidence_score": 20,
         "confidence_components": [
           {
@@ -11919,7 +11919,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.7249059247065566,
+        "upside_pct": -0.7249813622791179,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -72% downside, beyond the \u221220% margin required at Amber quality.",
@@ -11929,15 +11929,15 @@
         ]
       },
       "narrative": {
-        "one_line_view": "NESTLEIND.NS \u2014 SELL (medium conviction). Fair value \u20b9353 (Residual Income (Penman) \u20b9353), 72% below the \u20b91,282 price. The call clears the 20% margin of safety required at Amber earnings quality.",
+        "one_line_view": "NESTLEIND.NS \u2014 SELL (medium conviction). Fair value \u20b9352 (Residual Income (Penman) \u20b9352), 72% below the \u20b91,282 price. The call clears the 20% margin of safety required at Amber earnings quality.",
         "approach": "Approach \u2014 Consumer Defensive \u2014 Stable positive free cash flow \u2014 standard FCFF DCF model.",
         "what_drives_value": "What drives value \u2014 a ranked driver sensitivity is not available for this model.",
         "what_it_hinges_on": "What it hinges on \u2014 Sensitivity and scenarios unavailable for this model / data.",
         "earnings_quality": "Earnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.",
         "risks": "Risks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage.",
         "what_would_change_the_view": "What would change the view \u2014 the view turns more constructive if the primary discount input improves, or on an earnings-quality upgrade above Amber.",
-        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,506 (range \u20b91,300\u2013\u20b91,755) across 34 analysts, rated 'buy'; the model's \u20b9353 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
-        "thesis": "NESTLEIND.NS \u2014 SELL (medium conviction). Fair value \u20b9353 (Residual Income (Penman) \u20b9353), 72% below the \u20b91,282 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Consumer Defensive \u2014 Stable positive free cash flow \u2014 standard FCFF DCF model.\n\nWhat drives value \u2014 a ranked driver sensitivity is not available for this model.\n\nWhat it hinges on \u2014 Sensitivity and scenarios unavailable for this model / data.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage.\n\nWhat would change the view \u2014 the view turns more constructive if the primary discount input improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,506 (range \u20b91,300\u2013\u20b91,755) across 34 analysts, rated 'buy'; the model's \u20b9353 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "consensus_cross_check": "Consensus cross-check \u2014 sell-side mean target \u20b91,506 (range \u20b91,300\u2013\u20b91,755) across 34 analysts, rated 'buy'; the model's \u20b9352 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
+        "thesis": "NESTLEIND.NS \u2014 SELL (medium conviction). Fair value \u20b9352 (Residual Income (Penman) \u20b9352), 72% below the \u20b91,282 price. The call clears the 20% margin of safety required at Amber earnings quality.\n\nApproach \u2014 Consumer Defensive \u2014 Stable positive free cash flow \u2014 standard FCFF DCF model.\n\nWhat drives value \u2014 a ranked driver sensitivity is not available for this model.\n\nWhat it hinges on \u2014 Sensitivity and scenarios unavailable for this model / data.\n\nEarnings quality \u2014 screens Amber. Watch items: Piotroski F-score (red): Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage; Beneish M-score (na): Beneish M-score: insufficient two-year data. The remaining components screen clean.\n\nRisks & caveats \u2014 earnings-quality red on Piotroski F-score \u2014 Piotroski F = 2/6 \u2014 fundamentally weak across profitability/leverage.\n\nWhat would change the view \u2014 the view turns more constructive if the primary discount input improves, or on an earnings-quality upgrade above Amber.\n\nConsensus cross-check \u2014 sell-side mean target \u20b91,506 (range \u20b91,300\u2013\u20b91,755) across 34 analysts, rated 'buy'; the model's \u20b9352 fair value sits well below consensus. Consensus forward EPS feeds the model's forecast, but the sell-side target and rating are a cross-check only, not adopted \u2014 sell-side ratings skew structurally bullish.",
         "generator": "deterministic-template-v1"
       },
       "quality": {
@@ -12282,7 +12282,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.09986257158644353,
+        "wacc": 0.09987563927453773,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -12292,32 +12292,32 @@
         "equity_weight": 0.9977069602734789,
         "debt_weight": 0.0022930397265209625,
         "beta": {
-          "raw_regression_beta": 0.7780788168060634,
+          "raw_regression_beta": 0.7780788656461126,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.8513128072600624,
-          "bottom_up_beta": 0.6902322479318342,
-          "avg_unlevered_beta": 0.6890445195809859,
+          "blume_beta": 0.8513128399828955,
+          "bottom_up_beta": 0.6904193582416964,
+          "avg_unlevered_beta": 0.6892313079177435,
           "unlevered_peer_betas": [
-            0.6046203660863363,
-            0.7338603704904338,
-            1.0744519155496504,
+            0.6046868009823148,
+            0.7338668605984303,
+            1.075272143249447,
             0.5279943119231454,
-            0.5042956338553636
+            0.5043364228353795
           ],
           "target_debt_to_equity": 0.0022983098422931954,
           "peer_count": 5,
-          "beta_used": 0.6902322479318342,
+          "beta_used": 0.6904193582416964,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.0997162573552284,
-          "capm_ke_bottom_up": 0.0997162573552284,
-          "beta_used": 0.6902322479318342,
+          "capm_ke": 0.09972935507691877,
+          "capm_ke_bottom_up": 0.09972935507691877,
+          "beta_used": 0.6904193582416964,
           "size_premium": 0.005,
           "implied_ke": 0.0675161298232472,
           "implied_method": "residual_income",
-          "implied_gap": -0.032200127531981204,
+          "implied_gap": -0.03221322525367157,
           "gordon_implied_ke": 0.05987,
           "rim_implied_ke": 0.0675161298232472
         },
@@ -12485,37 +12485,37 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 97.16488030255357,
-          "high": 569.31504435,
+          "low": 97.27957274621079,
+          "high": 569.9870221499999,
           "median": 525.7877476116031,
-          "implied_pe": 569.31504435,
+          "implied_pe": 569.9870221499999,
           "implied_ev_ebitda": 525.7877476116031,
-          "implied_pb": 97.16488030255357,
+          "implied_pb": 97.27957274621079,
           "implied_ev_sales": null
         },
         "comps": [
           {
             "ticker": "AWL.NS",
             "name": "AWL Agri Business Ltd.",
-            "pe": 17.152637,
+            "pe": 17.171717,
             "ev_ebitda": 8.905,
-            "pb": 1.8134679,
+            "pb": 1.815485,
             "ev_sales": 0.271
           },
           {
             "ticker": "BIKAJI.NS",
             "name": "Bikaji Foods International Ltd.",
-            "pe": 48.335052,
+            "pe": 48.350517,
             "ev_ebitda": 30.366,
-            "pb": 6.89313,
+            "pb": 6.895335,
             "ev_sales": 3.763
           },
           {
             "ticker": "BBTC.NS",
             "name": "Bombay Burmah Trading Corporation Ltd.",
-            "pe": 6.4700823,
+            "pe": 6.4948344,
             "ev_ebitda": 2.692,
-            "pb": 1.0916708,
+            "pb": 1.0958471,
             "ev_sales": 0.501
           },
           {
@@ -12529,9 +12529,9 @@
           {
             "ticker": "CCL.NS",
             "name": "CCL Products (I) Ltd.",
-            "pe": 26.917969,
+            "pe": 26.949741,
             "ev_ebitda": 18.538,
-            "pb": 4.672185,
+            "pb": 4.6777,
             "ev_sales": 2.815
           }
         ],
@@ -12547,7 +12547,7 @@
       }
     },
     "MARUTI.NS": {
-      "data_as_of": "2026-12-26T10:27:52Z",
+      "data_as_of": "2026-12-27T10:37:04Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -12566,7 +12566,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:52Z"
+          "sourced_at": "2026-12-27T10:37:04Z"
         },
         "disclosures": []
       },
@@ -12579,15 +12579,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 3810.156289961088,
-        "upside_pct": -0.7120280938733967,
-        "bear_value": 3238.632846466925,
-        "bull_value": 4381.679733455251,
+        "target_price": 3810.156175056807,
+        "upside_pct": -0.7120281025578712,
+        "bear_value": 3238.632748798286,
+        "bull_value": 4381.679601315328,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 3810.156289961088,
-        "blended_value": 3810.156289961088,
+        "secondary_value": 3810.156175056807,
+        "blended_value": 3810.156175056807,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -12636,13 +12636,13 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.7120280938733967,
+        "upside_pct": -0.7120281025578712,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -71% downside, beyond the \u221220% margin required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Neutral (weak, headline-only signal)"
+          "News sentiment: Positive (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -13022,7 +13022,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.13066978070624766,
+        "wacc": 0.1306697828405572,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -13036,28 +13036,28 @@
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
           "blume_beta": 1.0192180686604124,
-          "bottom_up_beta": 1.1320927450244642,
-          "avg_unlevered_beta": 1.1318831627482824,
+          "bottom_up_beta": 1.1320927755221277,
+          "avg_unlevered_beta": 1.1318831932403,
           "unlevered_peer_betas": [
             0.9354461878496912,
-            0.9861318534678515,
+            0.9861318419063293,
             1.0867781382651847,
             1.6120464044307643,
-            1.0390132297279198
+            1.039013393749531
           ],
           "target_debt_to_equity": 0.0002468832862842711,
           "peer_count": 5,
-          "beta_used": 1.1320927450244642,
+          "beta_used": 1.1320927755221277,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.1306464921517125,
-          "capm_ke_bottom_up": 0.1306464921517125,
-          "beta_used": 1.1320927450244642,
+          "capm_ke": 0.13064649428654895,
+          "capm_ke_bottom_up": 0.13064649428654895,
+          "beta_used": 1.1320927755221277,
           "size_premium": 0.005,
           "implied_ke": 0.0706698276723869,
           "implied_method": "residual_income",
-          "implied_gap": -0.059976664479325606,
+          "implied_gap": -0.05997666661416205,
           "gordon_implied_ke": 0.061130000000000004,
           "rim_implied_ke": 0.0706698276723869
         },
@@ -13308,7 +13308,7 @@
       }
     },
     "BAJAJ-AUTO.NS": {
-      "data_as_of": "2026-12-26T10:27:55Z",
+      "data_as_of": "2026-12-27T10:37:06Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -13327,7 +13327,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:27:55Z"
+          "sourced_at": "2026-12-27T10:37:06Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -13342,15 +13342,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 3758.4616400285277,
-        "upside_pct": -0.638087468461384,
-        "bear_value": 3194.6923940242486,
-        "bull_value": 4322.230886032807,
+        "target_price": 3758.4612949813036,
+        "upside_pct": -0.6380875016869231,
+        "bear_value": 3194.692100734108,
+        "bull_value": 4322.230489228499,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 3758.4616400285277,
-        "blended_value": 3758.4616400285277,
+        "secondary_value": 3758.4612949813036,
+        "blended_value": 3758.4612949813036,
         "confidence_score": 20,
         "confidence_components": [
           {
@@ -13405,13 +13405,13 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.638087468461384,
+        "upside_pct": -0.6380875016869231,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -64% downside, beyond the \u221220% margin required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Mildly negative (weak, headline-only signal)"
+          "News sentiment: Negative (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -13795,7 +13795,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.13142661304207573,
+        "wacc": 0.1314266195295273,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -13805,32 +13805,32 @@
         "equity_weight": 0.962169304451084,
         "debt_weight": 0.037830695548916056,
         "beta": {
-          "raw_regression_beta": 1.0259023296327565,
+          "raw_regression_beta": 1.0259022646414413,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 500 (^CRSLDX)",
-          "blume_beta": 1.017354560853947,
-          "bottom_up_beta": 1.1732223150708063,
-          "avg_unlevered_beta": 1.139616621218115,
+          "blume_beta": 1.0173545173097658,
+          "bottom_up_beta": 1.173222411392607,
+          "avg_unlevered_beta": 1.1396167147808811,
           "unlevered_peer_betas": [
             0.9372578099138411,
             1.0113947698647425,
             1.5666636859731875,
-            0.9856153747049669,
-            1.1971514656338376
+            0.9856156459469221,
+            1.197151662205712
           ],
           "target_debt_to_equity": 0.03931812766620985,
           "peer_count": 5,
-          "beta_used": 1.1732223150708063,
+          "beta_used": 1.173222411392607,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.13352556205495647,
-          "capm_ke_bottom_up": 0.13352556205495647,
-          "beta_used": 1.1732223150708063,
+          "capm_ke": 0.1335255687974825,
+          "capm_ke_bottom_up": 0.1335255687974825,
+          "beta_used": 1.173222411392607,
           "size_premium": 0.005,
           "implied_ke": 0.0890620056933896,
           "implied_method": "residual_income",
-          "implied_gap": -0.044463556361566875,
+          "implied_gap": -0.04446356310409291,
           "gordon_implied_ke": 0.06512,
           "rim_implied_ke": 0.0890620056933896
         },
@@ -14067,7 +14067,7 @@
       }
     },
     "SUNPHARMA.NS": {
-      "data_as_of": "2026-12-26T10:28:08Z",
+      "data_as_of": "2026-12-27T10:37:18Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -14086,7 +14086,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:28:07Z"
+          "sourced_at": "2026-12-27T10:37:18Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -14101,15 +14101,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 614.2025689944679,
-        "upside_pct": -0.7117096601762647,
-        "bear_value": 522.0721836452977,
-        "bull_value": 706.3329543436381,
+        "target_price": 614.202098617853,
+        "upside_pct": -0.7117098809585294,
+        "bear_value": 522.0717838251751,
+        "bull_value": 706.332413410531,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 614.2025689944679,
-        "blended_value": 614.2025689944679,
+        "secondary_value": 614.202098617853,
+        "blended_value": 614.202098617853,
         "confidence_score": 35,
         "confidence_components": [
           {
@@ -14164,13 +14164,13 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.7117096601762647,
+        "upside_pct": -0.7117098809585294,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -71% downside, beyond the \u221220% margin required at Amber quality.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Mildly negative (weak, headline-only signal)"
+          "News sentiment: Negative (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -14552,7 +14552,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.10451437745158461,
+        "wacc": 0.10451441555932105,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -14562,32 +14562,32 @@
         "equity_weight": 0.9933519930723584,
         "debt_weight": 0.006648006927641554,
         "beta": {
-          "raw_regression_beta": 0.5428098614954469,
+          "raw_regression_beta": 0.5428100676189853,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.6936826072019494,
-          "bottom_up_beta": 0.7616655935829901,
-          "avg_unlevered_beta": 0.7578616027366007,
+          "blume_beta": 0.6936827453047202,
+          "bottom_up_beta": 0.7616661416225958,
+          "avg_unlevered_beta": 0.7578621480391291,
           "unlevered_peer_betas": [
-            0.5229359580789427,
-            0.7418401972020754,
-            0.6456666883962553,
-            0.7110713378251665,
-            1.1677938321805637
+            0.5229388807663631,
+            0.7418390759297412,
+            0.6456666781016382,
+            0.7110714465832935,
+            1.16779465881461
           ],
           "target_debt_to_equity": 0.006692498705398274,
           "peer_count": 5,
-          "beta_used": 0.7616655935829901,
+          "beta_used": 0.7616661416225958,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.10471659155080931,
-          "capm_ke_bottom_up": 0.10471659155080931,
-          "beta_used": 0.7616655935829901,
+          "capm_ke": 0.10471662991358172,
+          "capm_ke_bottom_up": 0.10471662991358172,
+          "beta_used": 0.7616661416225958,
           "size_premium": 0.005,
           "implied_ke": 0.064174829379062,
           "implied_method": "residual_income",
-          "implied_gap": -0.040541762171747306,
+          "implied_gap": -0.04054180053451971,
           "gordon_implied_ke": 0.057875,
           "rim_implied_ke": 0.064174829379062
         },
@@ -14774,17 +14774,17 @@
           {
             "ticker": "ABBOTINDIA.NS",
             "name": "Abbott India Ltd.",
-            "pe": 34.584282,
+            "pe": 34.67428,
             "ev_ebitda": 28.018,
-            "pb": 13.386262,
+            "pb": 13.421096,
             "ev_sales": 7.747
           },
           {
             "ticker": "AJANTPHARM.NS",
             "name": "Ajanta Pharmaceuticals Ltd.",
-            "pe": 32.526264,
+            "pe": 32.51252,
             "ev_ebitda": 23.571,
-            "pb": 8.518451,
+            "pb": 8.514851,
             "ev_sales": 6.573
           },
           {
@@ -14806,9 +14806,9 @@
           {
             "ticker": "CAPLIPOINT.NS",
             "name": "Caplin Point Laboratories Ltd.",
-            "pe": 21.725664,
+            "pe": 21.792034,
             "ev_ebitda": 16.946,
-            "pb": 3.8984344,
+            "pb": 3.9103441,
             "ev_sales": 5.913
           }
         ],
@@ -14824,7 +14824,7 @@
       }
     },
     "DRREDDY.NS": {
-      "data_as_of": "2026-12-26T10:28:10Z",
+      "data_as_of": "2026-12-27T10:37:21Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -14843,7 +14843,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:28:10Z"
+          "sourced_at": "2026-12-27T10:37:20Z"
         },
         "disclosures": []
       },
@@ -14856,15 +14856,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 505.19702150425115,
-        "upside_pct": -0.6200097619373817,
-        "bear_value": 429.41746827861346,
-        "bull_value": 580.9765747298887,
+        "target_price": 505.196643626683,
+        "upside_pct": -0.6200100461627056,
+        "bear_value": 429.4171470826805,
+        "bull_value": 580.9761401706854,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 505.19702150425115,
-        "blended_value": 505.19702150425115,
+        "secondary_value": 505.196643626683,
+        "blended_value": 505.196643626683,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -14913,7 +14913,7 @@
         "action": "SELL",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.6200097619373817,
+        "upside_pct": -0.6200100461627056,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies -62% downside, beyond the \u221220% margin required at Amber quality.",
@@ -15299,7 +15299,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.10676636918246421,
+        "wacc": 0.10676640591282709,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -15309,32 +15309,32 @@
         "equity_weight": 0.9584565634454502,
         "debt_weight": 0.04154343655454989,
         "beta": {
-          "raw_regression_beta": 0.613638621411057,
+          "raw_regression_beta": 0.6136384909968399,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.7411378763454082,
-          "bottom_up_beta": 0.8209246532665586,
-          "avg_unlevered_beta": 0.7950781921251276,
+          "blume_beta": 0.7411377889678827,
+          "bottom_up_beta": 0.820925200729521,
+          "avg_unlevered_beta": 0.7950787223514532,
           "unlevered_peer_betas": [
-            0.5233373584049724,
-            0.7750750105328564,
-            0.626296355631451,
-            0.7836119246940005,
-            1.2670703113623576
+            0.5233403369992976,
+            0.7750739015016868,
+            0.6262962724882385,
+            0.7836119342256962,
+            1.2670711665423466
           ],
           "target_debt_to_equity": 0.043344099397900675,
           "peer_count": 5,
-          "beta_used": 0.8209246532665586,
+          "beta_used": 0.820925200729521,
           "beta_used_source": "bottom_up"
         },
         "cost_of_equity": {
-          "capm_ke": 0.10886472572865911,
-          "capm_ke_bottom_up": 0.10886472572865911,
-          "beta_used": 0.8209246532665586,
+          "capm_ke": 0.10886476405106649,
+          "capm_ke_bottom_up": 0.10886476405106649,
+          "beta_used": 0.820925200729521,
           "size_premium": 0.005,
           "implied_ke": 0.05816590810075866,
           "implied_method": "residual_income",
-          "implied_gap": -0.050698817627900454,
+          "implied_gap": -0.050698855950307826,
           "gordon_implied_ke": 0.056245353170000005,
           "rim_implied_ke": 0.05816590810075866
         },
@@ -15535,17 +15535,17 @@
           {
             "ticker": "ABBOTINDIA.NS",
             "name": "Abbott India Ltd.",
-            "pe": 34.584282,
+            "pe": 34.67428,
             "ev_ebitda": 28.018,
-            "pb": 13.386262,
+            "pb": 13.421096,
             "ev_sales": 7.747
           },
           {
             "ticker": "AJANTPHARM.NS",
             "name": "Ajanta Pharmaceuticals Ltd.",
-            "pe": 32.526264,
+            "pe": 32.51252,
             "ev_ebitda": 23.571,
-            "pb": 8.518451,
+            "pb": 8.514851,
             "ev_sales": 6.573
           },
           {
@@ -15567,9 +15567,9 @@
           {
             "ticker": "CAPLIPOINT.NS",
             "name": "Caplin Point Laboratories Ltd.",
-            "pe": 21.725664,
+            "pe": 21.792034,
             "ev_ebitda": 16.946,
-            "pb": 3.8984344,
+            "pb": 3.9103441,
             "ev_sales": 5.913
           }
         ],
@@ -15585,7 +15585,7 @@
       }
     },
     "NTPC.NS": {
-      "data_as_of": "2026-12-26T10:28:18Z",
+      "data_as_of": "2026-12-27T10:37:28Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -15604,7 +15604,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:28:18Z"
+          "sourced_at": "2026-12-27T10:37:28Z"
         },
         "disclosures": []
       },
@@ -15617,15 +15617,15 @@
       },
       "conviction": {
         "rating": "HOLD",
-        "target_price": 333.39101362870747,
-        "upside_pct": 0.05436753203259803,
-        "bear_value": 283.38236158440134,
-        "bull_value": 383.39966567301354,
+        "target_price": 333.3910487548576,
+        "upside_pct": 0.05436764312099185,
+        "bear_value": 283.38239144162895,
+        "bull_value": 383.3997060680862,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 333.39101362870747,
-        "blended_value": 333.39101362870747,
+        "secondary_value": 333.3910487548576,
+        "blended_value": 333.3910487548576,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -15674,7 +15674,7 @@
         "action": "HOLD",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": 0.05436753203259803,
+        "upside_pct": 0.05436764312099185,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value is within \u00b120% of price (+5%) \u2014 fairly valued, Hold.",
@@ -16060,7 +16060,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.07560509361712286,
+        "wacc": 0.07560509058070043,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -16070,32 +16070,32 @@
         "equity_weight": 0.548149153869591,
         "debt_weight": 0.451850846130409,
         "beta": {
-          "raw_regression_beta": 0.7071978545737955,
+          "raw_regression_beta": 0.7071977364627268,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.8038225625644431,
-          "bottom_up_beta": 1.6200749029533568,
-          "avg_unlevered_beta": 1.0011334346423943,
+          "blume_beta": 0.8038224834300269,
+          "bottom_up_beta": 1.6203640005819346,
+          "avg_unlevered_beta": 1.0013120839760254,
           "unlevered_peer_betas": [
-            0.44587199348272955,
+            0.446839682443595,
             1.1950872998278141,
             1.0916253826019557,
             1.103498640988754,
-            1.169583856310719
+            1.1695094140180087
           ],
           "target_debt_to_equity": 0.8243209771293524,
           "peer_count": 5,
-          "beta_used": 0.8038225625644431,
+          "beta_used": 0.8038224834300269,
           "beta_used_source": "blume_regression"
         },
         "cost_of_equity": {
-          "capm_ke": 0.10766757937951102,
-          "capm_ke_bottom_up": 0.16480524320673498,
-          "beta_used": 0.8038225625644431,
+          "capm_ke": 0.1076675738401019,
+          "capm_ke_bottom_up": 0.16482548004073544,
+          "beta_used": 0.8038224834300269,
           "size_premium": 0.005,
           "implied_ke": 0.0804085796,
           "implied_method": "gordon",
-          "implied_gap": -0.027258999779511017,
+          "implied_gap": -0.02725899424010189,
           "gordon_implied_ke": 0.0804085796,
           "rim_implied_ke": 0.11585484222480467
         },
@@ -16298,9 +16298,9 @@
           {
             "ticker": "ACMESOLAR.NS",
             "name": "ACME Solar Holdings Ltd.",
-            "pe": 35.02595,
+            "pe": 35.20761,
             "ev_ebitda": 17.894,
-            "pb": 3.2489989,
+            "pb": 3.2658498,
             "ev_sales": 15.841
           },
           {
@@ -16330,9 +16330,9 @@
           {
             "ticker": "ATGL.NS",
             "name": "Adani Total Gas Ltd.",
-            "pe": 84.193825,
+            "pe": 84.04803,
             "ev_ebitda": 47.232,
-            "pb": 10.398043,
+            "pb": 10.380036,
             "ev_sales": 8.273
           }
         ],
@@ -16348,7 +16348,7 @@
       }
     },
     "POWERGRID.NS": {
-      "data_as_of": "2026-12-26T10:28:21Z",
+      "data_as_of": "2026-12-27T10:37:30Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -16367,7 +16367,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:28:21Z"
+          "sourced_at": "2026-12-27T10:37:30Z"
         },
         "disclosures": []
       },
@@ -16380,15 +16380,15 @@
       },
       "conviction": {
         "rating": "SELL",
-        "target_price": 218.11788337425145,
-        "upside_pct": -0.18551947955843373,
-        "bear_value": 185.40020086811373,
-        "bull_value": 250.83556588038914,
+        "target_price": 218.11786827403407,
+        "upside_pct": -0.18551953594460768,
+        "bear_value": 185.40018803292895,
+        "bull_value": 250.83554851513915,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 218.11788337425145,
-        "blended_value": 218.11788337425145,
+        "secondary_value": 218.11786827403407,
+        "blended_value": 218.11786827403407,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -16437,13 +16437,13 @@
         "action": "HOLD",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": -0.18551947955843373,
+        "upside_pct": -0.18551953594460768,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value is within \u00b120% of price (-19%) \u2014 fairly valued, Hold.",
         "overlay_notes": [
           "Broker consensus: pending (Phase 3)",
-          "News sentiment: Mildly negative (weak, headline-only signal)"
+          "News sentiment: Negative (weak, headline-only signal)"
         ]
       },
       "narrative": {
@@ -16823,7 +16823,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.08947762753458378,
+        "wacc": 0.08947763002676619,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -16833,32 +16833,32 @@
         "equity_weight": 0.6439859790871088,
         "debt_weight": 0.35601402091289125,
         "beta": {
-          "raw_regression_beta": 0.7627645727327957,
+          "raw_regression_beta": 0.762764655247352,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.8410522637309732,
-          "bottom_up_beta": 1.594335609446118,
-          "avg_unlevered_beta": 1.1270403172076056,
+          "blume_beta": 0.841052319015726,
+          "bottom_up_beta": 1.5946641578827447,
+          "avg_unlevered_beta": 1.127272569019608,
           "unlevered_peer_betas": [
-            0.5737007552583195,
+            0.5749458747002635,
             1.3151764133101524,
             1.216711804993719,
             1.2120585001478374,
-            1.3175541123279997
+            1.3174702519460677
           ],
           "target_debt_to_equity": 0.5528288386302507,
           "peer_count": 5,
-          "beta_used": 0.8410522637309732,
+          "beta_used": 0.841052319015726,
           "beta_used_source": "blume_regression"
         },
         "cost_of_equity": {
-          "capm_ke": 0.11027365846116813,
-          "capm_ke_bottom_up": 0.1630034926612283,
-          "beta_used": 0.8410522637309732,
+          "capm_ke": 0.11027366233110084,
+          "capm_ke_bottom_up": 0.16302649105179215,
+          "beta_used": 0.841052319015726,
           "size_premium": 0.005,
           "implied_ke": 0.07936241525,
           "implied_method": "gordon",
-          "implied_gap": -0.03091124321116813,
+          "implied_gap": -0.030911247081100837,
           "gordon_implied_ke": 0.07936241525,
           "rim_implied_ke": 0.09610349744073905
         },
@@ -17061,9 +17061,9 @@
           {
             "ticker": "ACMESOLAR.NS",
             "name": "ACME Solar Holdings Ltd.",
-            "pe": 35.02595,
+            "pe": 35.20761,
             "ev_ebitda": 17.894,
-            "pb": 3.2489989,
+            "pb": 3.2658498,
             "ev_sales": 15.841
           },
           {
@@ -17093,9 +17093,9 @@
           {
             "ticker": "ATGL.NS",
             "name": "Adani Total Gas Ltd.",
-            "pe": 84.193825,
+            "pe": 84.04803,
             "ev_ebitda": 47.232,
-            "pb": 10.398043,
+            "pb": 10.380036,
             "ev_sales": 8.273
           }
         ],
@@ -17111,7 +17111,7 @@
       }
     },
     "COALINDIA.NS": {
-      "data_as_of": "2026-12-26T10:28:26Z",
+      "data_as_of": "2026-12-27T10:37:35Z",
       "source": "snapshot",
       "provenance": {
         "fundamentals": {
@@ -17130,7 +17130,7 @@
         "news": {
           "source": "Google News RSS",
           "headline_count": 10,
-          "sourced_at": "2026-12-26T10:28:26Z"
+          "sourced_at": "2026-12-27T10:37:35Z"
         },
         "disclosures": [
           "Fundamentals cover 4 FY (FY23\u2013FY26). Any 5y-average computations (e.g. trailing ROE) use the available 4y window."
@@ -17145,15 +17145,15 @@
       },
       "conviction": {
         "rating": "BUY",
-        "target_price": 1198.620638162994,
-        "upside_pct": 2.1295578019921515,
-        "bear_value": 1018.8275424385449,
-        "bull_value": 1378.413733887443,
+        "target_price": 1198.6201380043183,
+        "upside_pct": 2.1295564960948257,
+        "bear_value": 1018.8271173036705,
+        "bull_value": 1378.413158704966,
         "primary_model": "fcff",
         "primary_value": null,
         "secondary_model": "Residual Income (Penman)",
-        "secondary_value": 1198.620638162994,
-        "blended_value": 1198.620638162994,
+        "secondary_value": 1198.6201380043183,
+        "blended_value": 1198.6201380043183,
         "confidence_score": 45,
         "confidence_components": [
           {
@@ -17202,7 +17202,7 @@
         "action": "BUY",
         "conviction": "medium",
         "flagged": false,
-        "upside_pct": 2.1295578019921515,
+        "upside_pct": 2.1295564960948257,
         "required_margin_of_safety": 0.2,
         "quality_verdict": "Amber",
         "reason": "Intrinsic value implies +213% upside, clearing the 20% margin of safety required at Amber quality.",
@@ -17588,7 +17588,7 @@
         }
       },
       "cost_of_capital": {
-        "wacc": 0.0872752436146009,
+        "wacc": 0.08727525820424667,
         "risk_free_rate": 0.046400000000000004,
         "equity_risk_premium": 0.07,
         "tax_rate": 0.25,
@@ -17598,32 +17598,32 @@
         "equity_weight": 0.9596917978067927,
         "debt_weight": 0.04030820219320732,
         "beta": {
-          "raw_regression_beta": 0.29244428880172596,
+          "raw_regression_beta": 0.2924446129473194,
           "raw_beta_obs": 104,
           "raw_beta_source": "2y-weekly OLS vs Nifty 50 (^NSEI)",
-          "blume_beta": 0.5259376734971564,
-          "bottom_up_beta": 1.1260210026429638,
-          "avg_unlevered_beta": 1.0916335670298156,
+          "blume_beta": 0.525937890674704,
+          "bottom_up_beta": 1.1260320859574748,
+          "avg_unlevered_beta": 1.091644311872164,
           "unlevered_peer_betas": [
             1.0614318501785924,
-            1.3366501420303687,
-            1.7200411508459619,
-            0.9017473749914571,
-            0.43829731710269865
+            1.3363369388705297,
+            1.720409020124347,
+            0.9017473224252371,
+            0.4382964277621141
           ],
           "target_debt_to_equity": 0.042001194847475665,
           "peer_count": 5,
-          "beta_used": 0.5259376734971564,
+          "beta_used": 0.525937890674704,
           "beta_used_source": "blume_regression"
         },
         "cost_of_equity": {
-          "capm_ke": 0.08821563714480096,
-          "capm_ke_bottom_up": 0.1302214701850075,
-          "beta_used": 0.5259376734971564,
+          "capm_ke": 0.08821565234722929,
+          "capm_ke_bottom_up": 0.13022224601702326,
+          "beta_used": 0.525937890674704,
           "size_premium": 0.005,
           "implied_ke": 0.122764118,
           "implied_method": "gordon",
-          "implied_gap": 0.03454848085519904,
+          "implied_gap": 0.03454846565277071,
           "gordon_implied_ke": 0.122764118,
           "rim_implied_ke": 0.17593238608884978
         },
@@ -17806,12 +17806,12 @@
         "sotp": null,
         "path_to_breakeven": null,
         "relative": {
-          "low": 1536.6250609012966,
-          "high": 2151.1370404,
+          "low": 1540.720843202816,
+          "high": 2142.2683669999997,
           "median": 2020.7341309595263,
-          "implied_pe": 2151.1370404,
+          "implied_pe": 2142.2683669999997,
           "implied_ev_ebitda": 2020.7341309595263,
-          "implied_pb": 1536.6250609012966,
+          "implied_pb": 1540.720843202816,
           "implied_ev_sales": null
         },
         "comps": [
@@ -17826,17 +17826,17 @@
           {
             "ticker": "AEGISLOG.NS",
             "name": "Aegis Logistics Ltd.",
-            "pe": 39.73286,
+            "pe": 39.56905,
             "ev_ebitda": 27.901,
-            "pb": 8.317156,
+            "pb": 8.282866,
             "ev_sales": 6.428
           },
           {
             "ticker": "AEGISVOPAK.NS",
             "name": "Aegis Vopak Terminals Ltd.",
-            "pe": 124.57031,
+            "pe": 124.90234,
             "ev_ebitda": 56.478,
-            "pb": 7.9510317,
+            "pb": 7.9722247,
             "ev_sales": 39.737
           },
           {
@@ -17850,9 +17850,9 @@
           {
             "ticker": "CASTROLIND.NS",
             "name": "Castrol India Ltd.",
-            "pe": 18.55142,
+            "pe": 18.531832,
             "ev_ebitda": 12.497,
-            "pb": 9.829268,
+            "pb": 9.81889,
             "ev_sales": 2.722
           }
         ],
